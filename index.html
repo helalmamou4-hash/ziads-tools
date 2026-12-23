@@ -1,93 +1,120 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <title>(ziads-tools)</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#01875f">
-    <link rel="manifest" href="manifest.json">
-    <link rel="apple-touch-icon" href="icon-192.png">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#01875f">
+<title>تطبيقاتي · ziads-tools</title>
+<meta name="description" content="ألعاب وتطبيقات أندرويد من صنع زياد، تحميل مباشر.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<div class="wrap">
 
-    <div class="content-container">    <h1>أهلاً بك في موقعي ziads-tools</h1>
-        <p style="margin:14px 0 4px"><a href="apps.html" style="display:inline-block;padding:12px 22px;border-radius:10px;background:#111;color:#fff;text-decoration:none;font-weight:bold;font-family:Arial,sans-serif">تطبيقاتي: تحميل التطبيقات</a></p>
-        انا زياد سليمان محمود
-        <p id="myText">أنا أتعلم الآن كيف أقوم بإنشاء موقع ويب.</p>
-        
-        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" alt="صورة لوجو جوجل">
-        
-        <br><br> 
-        
-        <button onclick="changeText()" class="action-button">دوس هنا عشان تغير الكلام</button>
+  <header class="hdr">
+    <div class="brand">
+      <h1>تطبيقاتي</h1>
+      <p>ألعاب وتطبيقات أندرويد من صنع زياد · تحميل مباشر</p>
     </div>
-
-    <!-- ===== مكان إعلان واحد (الصفحة الرئيسية) ===== -->
-    <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
-    <div class="ad-slot" data-ad-slot="home"></div>
-    <!-- ===== نهاية مكان الإعلان ===== -->
-
-    <div class="speaker-section">
-        <button id="speakerButton" class="main-button blue-button">
-            اضغط لبدء تنظيف السماعة
-        </button>
+    <div class="hdr-actions">
+      <button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-    <audio id="toneAudio" src="tone.mp3" preload="auto"></audio>
+    <nav class="menu" id="mainmenu" hidden>
+      <button type="button" data-install>إضافة على الشاشة الرئيسية</button>
+      <a href="#apps">تطبيقاتي</a>
+      <a href="#games">ألعابي</a>
+      <p class="menu-hint" hidden></p>
+    </nav>
+  </header>
 
-    
-    <script>
-        // 1. كود وظيفة تغيير النص الأصلي
-        function changeText() {
-            document.getElementById("myText").innerHTML = "مبروك! إنت عملت أول تطبيق ويب!";
-        }  
+  <section class="sec" id="games">
+    <div class="sec-head">
+      <h2>ألعابي</h2>
+      <span>لعبتين</span>
+    </div>
+    <div class="grid">
+      <a class="card" href="app-kameen.html">
+        <span class="icon"><img src="icons/kameen.png" alt="كمين"></span>
+        <span class="name">كمين</span>
+        <span class="meta">لعبة تصويب ثلاثية الأبعاد · 16 ميجا</span>
+        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
+      </a>
+      <a class="card" href="app-speed.html">
+        <span class="icon"><img src="icons/speed.png" alt="لعبة سباق عربيات"></span>
+        <span class="name">لعبة سباق عربيات</span>
+        <span class="meta">٦ عربيات و٣ حلبات · 13.5 ميجا · أندرويد 5+</span>
+        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
+      </a>
+    </div>
+  </section>
 
-        // 2. كود وظيفة تشغيل نغمة التنظيف (مع تزويد مستوى الصوت)
-        const speakerButton = document.getElementById('speakerButton');
-        const audio = document.getElementById('toneAudio');
+  <section class="sec" id="apps">
+    <div class="sec-head">
+      <h2>تطبيقاتي</h2>
+      <span>٤ تطبيقات</span>
+    </div>
+    <div class="grid">
+      <a class="card" href="app-salat.html" title="مواقيت الصلاة الخمسة والشروق محسوبة على الجهاز من غير إنترنت خالص، الهيئة المصرية العامة للمساحة و٩ طرق حساب، أصوات أذان حقيقية تختار منها، تقويم شهري، وقبلة ببوصلة الموبايل.">
+        <span class="icon"><img src="icons/salat.png" alt="مواقيت الصلاة والأذان"></span>
+        <span class="name">مواقيت الصلاة والأذان</span>
+        <span class="meta">مواقيت الصلاة بدون إنترنت · 16.4 ميجا · أندرويد 5+</span>
+        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
+      </a>
+      <a class="card" href="app-shir-2.html">
+        <span class="icon"><img src="icons/shir.png" alt="شير 2.0"></span>
+        <span class="name">شير 2.0</span>
+        <span class="meta">نقل ملفات على نفس الشبكة · 79 كيلو · أندرويد 5+</span>
+        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
+      </a>
+      <a class="card" href="app-shir.html">
+        <span class="icon"><img src="icons/shir.png" alt="شير"></span>
+        <span class="name">شير</span>
+        <span class="meta">النسخة الأولى · 62 كيلو · أندرويد 5+</span>
+        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
+      </a>
+      <a class="card" href="app-dialer.html">
+        <span class="icon"><svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#a78bfa"/>
+              <stop offset="1" stop-color="#6366f1"/>
+            </linearGradient>
+          </defs>
+          <rect width="100" height="100" fill="url(#pg)"/>
+          <path d="M35 28c-3 0-6 3-6 7 0 17 12 29 29 29 4 0 7-3 7-6l-1-6c0-2-2-3-4-3l-6 2c-4-2-8-6-10-10l2-6c0-2-1-4-3-4z" fill="#ffffff"/>
+        </svg></span>
+        <span class="name">تغيير شاشة الاتصال لشاشة آيفون</span>
+        <span class="meta">شاشة اتصال بشكل الآيفون · 4.1 ميجا</span>
+        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
+      </a>
+    </div>
+  </section>
 
-        speakerButton.addEventListener('click', function() {
-            // ✅ الكود الذي يضمن رفع مستوى الصوت إلى الأقصى (1.0)
-            audio.volume = 1.0; 
-            
-            audio.play()
-                .then(() => {
-                    speakerButton.textContent = 'جاري التنظيف... لا تغلق الصفحة';
-                    speakerButton.classList.add('playing');
-                })
-                .catch(error => {
-                    // هذا التنبيه يظهر بسبب قيود المتصفحات التي تحدثنا عنها
-                    alert('فشل التشغيل، تأكد من أن هاتفك ليس على وضع الصامت وقم برفع مستوى الصوت يدوياً.');
-                });
-            
-            // إيقاف الصوت بعد 10 ثوانٍ (يمكنك تغيير المدة)
-            setTimeout(() => {
-                audio.pause();
-                audio.currentTime = 0;
-                speakerButton.textContent = 'اضغط لبدء تنظيف السماعة';
-                speakerButton.classList.remove('playing');
-            }, 10000); // 10 ثوانٍ
-        });
-    </script>
+  <!-- ===== مكان إعلان واحد (الصفحة الرئيسية) ===== -->
+  <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
+  <div class="ad-slot" data-ad-slot="home"></div>
+  <!-- ===== نهاية مكان الإعلان ===== -->
 
-    <script type="text/javascript">
-    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-    (function(){
-    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-    s1.async=true;
-    s1.src='https://embed.tawk.to/690e0f1b0063b91964a49dbc/1j9fem15p';
-    s1.charset='UTF-8';
-    s1.setAttribute('crossorigin','*');
-    s0.parentNode.insertBefore(s1,s0);
-    })();
-    </script>
+  <div class="note">
+    <b>ملاحظة:</b> التطبيقات مش على جوجل بلاي، فالتليفون هينبهك إنها من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.
+  </div>
 
-    <style>.ad-slot{margin:18px 0;text-align:center}.ad-slot:empty{display:none}</style>
-    <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function () {
-        navigator.serviceWorker.register('sw.js').catch(function () {});
-      });
-    }
-    </script>
-    </body>
+  <footer>
+    <p class="dev">مطور الموقع:
+      <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a>
+      <noscript><span class="email-off">فعّل الجافاسكريبت في المتصفح عشان يظهر الإيميل.</span></noscript>
+    </p>
+    <a href="index.html#apps">تطبيقاتي</a> · <a href="index.html#games">ألعابي</a> · <a href="privacy.html">الخصوصية</a><br>
+    ziads-tools · تطبيقات وألعاب من صنع زياد
+  </footer>
+</div>
+<script src="site.js"></script>
+</body>
 </html>

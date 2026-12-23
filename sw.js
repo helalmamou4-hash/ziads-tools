@@ -1,8 +1,8 @@
 /* service worker: كاش بسيط للصفحات والأيقونات، ومفيش تخزين لملفات الـAPK */
-const CACHE = 'ziads-tools-v2';
+const CACHE = 'ziads-tools-v3';
 const CORE = [
-  'apps.html', 'index.html', 'privacy.html',
-  'style.css', 'app.css', 'manifest.json',
+  'index.html', 'apps.html', 'privacy.html',
+  'site.css', 'app.css', 'site.js', 'manifest.json',
   'app-salat.html', 'app-shir.html', 'app-shir-2.html',
   'app-kameen.html', 'app-dialer.html', 'app-speed.html',
   'icons/kameen.png', 'icons/shir.png', 'icons/salat.png', 'icons/speed.png',
@@ -47,7 +47,7 @@ self.addEventListener('fetch', (e) => {
       } catch (err) {
         const cached = await cache.match(req, {ignoreSearch: true});
         if (cached) return cached;
-        const home = await cache.match('apps.html');
+        const home = await cache.match('index.html');
         if (home) return home;
         return new Response('مفيش نت ومفيش نسخة محفوظة.', {status: 503, headers: {'Content-Type': 'text/plain; charset=utf-8'}});
       }

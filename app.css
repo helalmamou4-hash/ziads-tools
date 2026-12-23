@@ -34,3 +34,7 @@ ul.feat li:before{content:"";position:absolute;right:0;top:9px;width:8px;height:
 footer{margin-top:26px;text-align:center;color:#9aa0a6;font-size:11.5px;line-height:2}
 footer a{color:#9aa0a6}
 @media(min-width:620px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* صفحات التطبيقات مش كروت مربعة زي الرئيسية */
+.card{display:block;text-align:right;aspect-ratio:auto;padding:16px 16px 8px}
+.hdr .brand p{display:none}

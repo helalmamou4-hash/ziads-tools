@@ -5,7 +5,7 @@
   "description": "تطبيقات أندرويد من صنع زياد، تحميل مباشر.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "apps.html",
+  "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
