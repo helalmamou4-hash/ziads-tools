@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#01875f">
+<title>مواقيت الصلاة والأذان · تطبيقات زياد</title>
+<meta name="description" content="مواقيت الصلاة بدون إنترنت، مع الأذان والقبلة · تحميل مباشر من تطبيقات زياد.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a class="back" href="apps.html">كل التطبيقات</a>
+    <a class="back" href="index.html">الرئيسية</a>
+  </div>
+
+  <section class="hero">
+    <span class="appicon"><img src="icons/salat.png" alt="مواقيت الصلاة والأذان"></span>
+    <div>
+      <h1>مواقيت الصلاة والأذان</h1>
+      <p class="tag">مواقيت الصلاة بدون إنترنت، مع الأذان والقبلة</p>
+      <div class="chips">
+        <span class="chip">الإصدار 2.0</span>
+        <span class="chip">15.7 ميجا</span>
+        <span class="chip">أندرويد 5.0+</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== مكان إعلان واحد (صفحة مواقيت الصلاة والأذان) ===== -->
+  <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
+  <div class="ad-slot" data-ad-slot="app-salat"></div>
+  <!-- ===== نهاية مكان الإعلان ===== -->
+
+  <section class="card">
+    <h2>عن التطبيق</h2>
+    <p>تطبيق بيحسب مواقيت الصلاة الخمسة والشروق على الموبايل نفسه، يعني شغال من غير إنترنت خالص.</p>
+    <p>الحساب على الهيئة المصرية العامة للمساحة، وفيه ٩ طرق حساب تانية لو انت بره مصر.</p>
+    <p>تختار صوت الأذان اللي يعجبك وتسمعه قبل كل صلاة، وفيه تنبيه قبل الأذان.</p>
+    <p>فيه كمان تقويم شهري تشوف منه مواقيت الشهر كله، واتجاه القبلة ببوصلة الموبايل، وسبحة وأذكار.</p>
+  </section>
+
+  <section class="card">
+    <h2>المميزات</h2>
+    <ul class="feat">
+      <li>المواقيت الخمسة والشروق بدون إنترنت</li>
+      <li>الهيئة المصرية العامة للمساحة و٩ طرق حساب</li>
+      <li>أصوات أذان حقيقية تختار منها</li>
+      <li>تنبيه قبل الأذان</li>
+      <li>تقويم شهري للمواقيت</li>
+      <li>اتجاه القبلة ببوصلة الموبايل</li>
+      <li>سبحة وأذكار</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>بيانات التطبيق</h2>
+    <dl class="facts">
+      <div><dt>الحجم</dt><dd>15.7 ميجا</dd></div>
+      <div><dt>أقل إصدار أندرويد</dt><dd>5.0 وأحدث</dd></div>
+      <div><dt>آخر تحديث</dt><dd>٢٣ ديسمبر ٢٠٢٦</dd></div>
+      <div><dt>الإصدار</dt><dd>2.0</dd></div>
+    </dl>
+  </section>
+
+  <div class="dl">
+    <a class="dlbtn" href="apk/salat.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل الـAPK</a>
+    <p class="warn">التطبيق ده مش منشور على جوجل بلاي، فالتليفون هينبهك إنه من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</p>
+  </div>
+
+  <footer>
+    <a href="apps.html">كل التطبيقات</a> · <a href="index.html">الرئيسية</a> · <a href="privacy.html">الخصوصية</a><br>
+    ziads-tools · تطبيقات من صنع زياد
+  </footer>
+</div>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
+</body>
+</html>

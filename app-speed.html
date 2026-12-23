@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#01875f">
+<title>لعبة سباق عربيات · تطبيقات زياد</title>
+<meta name="description" content="لعبة سباق ثلاثية الأبعاد على الموبايل · تحميل مباشر من تطبيقات زياد.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a class="back" href="apps.html">كل التطبيقات</a>
+    <a class="back" href="index.html">الرئيسية</a>
+  </div>
+
+  <section class="hero">
+    <span class="appicon"><img src="icons/speed.png" alt="لعبة سباق عربيات"></span>
+    <div>
+      <h1>لعبة سباق عربيات</h1>
+      <p class="tag">لعبة سباق ثلاثية الأبعاد على الموبايل</p>
+      <div class="chips">
+        <span class="chip">الإصدار 1.0</span>
+        <span class="chip">13.5 ميجا</span>
+        <span class="chip">أندرويد 5.0+</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== مكان إعلان واحد (صفحة لعبة سباق عربيات) ===== -->
+  <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
+  <div class="ad-slot" data-ad-slot="app-speed"></div>
+  <!-- ===== نهاية مكان الإعلان ===== -->
+
+  <section class="card">
+    <h2>عن التطبيق</h2>
+    <p>لعبة سباق عربيات ثلاثية الأبعاد، بتختار عربية وتنزل الحلبة وتسبق ٤ منافسين عليهم ألوان مختلفة.</p>
+    <p>اللعبة فيها ٦ عربيات و٣ حلبات، وكل سباق بيحسب المركز واللفة والوقت اللي بتعمله.</p>
+    <p>التحكم كله بأزرار على الشاشة: يمين وشمال وبنزين وفرازة، وفيه شريط بيوضح سرعتك.</p>
+    <p>الجرافيك بسيط وملون، وحجم اللعبة صغير فبتشتغل على الأجهزة القديمة.</p>
+  </section>
+
+  <section class="card">
+    <h2>المميزات</h2>
+    <ul class="feat">
+      <li>٦ عربيات بـ٦ ألوان مختلفة</li>
+      <li>٣ حلبات مختلفة</li>
+      <li>سباق ضد ٤ منافسين</li>
+      <li>عداد للمركز واللفة والوقت</li>
+      <li>تحكم باللمس على الشاشة</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>صور من التطبيق</h2>
+    <div class="shots">
+      <img src="shots/speed.png" alt="صورة من داخل لعبة سباق عربيات">
+    </div>
+    <p></p>
+  </section>
+
+  <section class="card">
+    <h2>بيانات التطبيق</h2>
+    <dl class="facts">
+      <div><dt>الحجم</dt><dd>13.5 ميجا</dd></div>
+      <div><dt>أقل إصدار أندرويد</dt><dd>5.0 وأحدث</dd></div>
+      <div><dt>آخر تحديث</dt><dd>٢٣ ديسمبر ٢٠٢٦</dd></div>
+      <div><dt>الإصدار</dt><dd>1.0</dd></div>
+    </dl>
+  </section>
+
+  <div class="dl">
+    <a class="dlbtn" href="apk/Speed-v1.0.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل الـAPK</a>
+    <p class="warn">التطبيق ده مش منشور على جوجل بلاي، فالتليفون هينبهك إنه من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</p>
+  </div>
+
+  <footer>
+    <a href="apps.html">كل التطبيقات</a> · <a href="index.html">الرئيسية</a> · <a href="privacy.html">الخصوصية</a><br>
+    ziads-tools · تطبيقات من صنع زياد
+  </footer>
+</div>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
+</body>
+</html>

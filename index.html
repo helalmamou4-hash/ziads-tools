@@ -2,6 +2,10 @@
 <html lang="ar" dir="rtl">
 <head>
     <title>(ziads-tools)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#01875f">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,6 +21,11 @@
         
         <button onclick="changeText()" class="action-button">دوس هنا عشان تغير الكلام</button>
     </div>
+
+    <!-- ===== مكان إعلان واحد (الصفحة الرئيسية) ===== -->
+    <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
+    <div class="ad-slot" data-ad-slot="home"></div>
+    <!-- ===== نهاية مكان الإعلان ===== -->
 
     <div class="speaker-section">
         <button id="speakerButton" class="main-button blue-button">
@@ -70,6 +79,15 @@
     s1.setAttribute('crossorigin','*');
     s0.parentNode.insertBefore(s1,s0);
     })();
+    </script>
+
+    <style>.ad-slot{margin:18px 0;text-align:center}.ad-slot:empty{display:none}</style>
+    <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
     </script>
     </body>
 </html>

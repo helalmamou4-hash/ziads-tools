@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#01875f">
+<title>الخصوصية · تطبيقات زياد</title>
+<meta name="description" content="سياسة الخصوصية لموقع تطبيقات زياد.">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a class="back" href="apps.html">كل التطبيقات</a>
+    <a class="back" href="index.html">الرئيسية</a>
+  </div>
+
+  <section class="hero">
+    <div>
+      <h1>الخصوصية</h1>
+      <p class="tag">الموقع ده بسيط، ومش بيجمع عنك أي بيانات.</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>إيه اللي الموقع بيعمله</h2>
+    <ul class="feat">
+      <li>الموقع مش بيجمع أي بيانات شخصية: مفيش تسجيل، ومفيش حسابات، ومفيش نماذج بتاخد اسمك أو ايميلك.</li>
+      <li>مفيش كوكيز تتبع ولا أدوات تحليل ولا بيكسل إعلانات.</li>
+      <li>مفيش أي حاجة بتتبعت لأي جهة عن اللي بتفتحه أو بتنزّله.</li>
+      <li>التطبيقات نفسها شغالة على تليفونك، وملفاتها بتتحمل من الموقع مباشرة.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>التخزين على جهازك</h2>
+    <ul class="feat">
+      <li>الموقع بيستخدم كاش المتصفح عشان الصفحات تفتح أسرع وتشتغل أوفلاين. الكاش ده على جهازك بس وممكن يتمسح من إعدادات المتصفح في أي وقت.</li>
+      <li>ملفات التطبيقات (APK) مش بتتخزن في الكاش، وبتتحمل من السيرفر كل مرة.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>حاجات برّه الموقع</h2>
+    <ul class="feat">
+      <li>الموقع بيحمّل خط العرض من جوجل فونتس. جوجل بتشوف إن جهازك طلب الخط، وده بيخضع لسياسة الخصوصية بتاعتهم.</li>
+      <li>لو الموقع اتثبت كتطبيق على الشاشة الرئيسية، لسه بيشتغل بنفس الطريقة وبنفس الكلام اللي فوق.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>لو حصل تغيير</h2>
+    <p>لو أضفنا أي حاجة بتجمع بيانات في المستقبل (زي إعلانات)، الصفحة دي هتتحدث قبلها وهنكتب هنا إيه اللي بيتجمع.</p>
+  </section>
+
+  <footer>
+    <a href="apps.html">كل التطبيقات</a> · <a href="index.html">الرئيسية</a><br>
+    ziads-tools · تطبيقات من صنع زياد
+  </footer>
+</div>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
+</body>
+</html>
