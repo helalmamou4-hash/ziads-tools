@@ -43,6 +43,18 @@
     installItem.classList.add('is-done');
     installItem.setAttribute('aria-disabled', 'true');
   }
+  function fallbackMessage() {
+    var ua = navigator.userAgent || '';
+    var isIOS = /iPad|iPhone|iPod/.test(ua) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var isFirefox = /Firefox|FxiOS/i.test(ua);
+    var isSafari = /Safari/i.test(ua) && !/Chrome|CriOS|Chromium|Edg|OPR|Firefox|FxiOS/i.test(ua);
+
+    if (isIOS) return 'من زرار المشاركة في سفاري اختار «إضافة إلى الشاشة الرئيسية».';
+    if (isFirefox) return 'فايرفوكس مش بيدعم تثبيت المواقع. افتح الموقع في كروم عشان تثبته.';
+    if (isSafari) return 'من زرار المشاركة في المتصفح اختار «إضافة إلى الشاشة الرئيسية».';
+    return 'المتصفح مش بيدعم تثبيت الموقع من هنا. افتح الموقع في كروم على أندرويد عشان تثبته.';
+  }
 
   if (installItem) {
     if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone) {
@@ -56,7 +68,7 @@
     installItem.addEventListener('click', function () {
       if (installItem.classList.contains('is-done')) return;
       if (!deferredPrompt) {
-        showHint('المتصفح مش بيعرض التثبيت دلوقتي. افتح قائمة المتصفح (⋮) واختار «إضافة إلى الشاشة الرئيسية».');
+        showHint(fallbackMessage());
         return;
       }
       deferredPrompt.prompt();
