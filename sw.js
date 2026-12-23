@@ -1,5 +1,5 @@
 /* service worker: كاش بسيط للصفحات والأيقونات، ومفيش تخزين لملفات الـAPK */
-const CACHE = 'ziads-tools-v1';
+const CACHE = 'ziads-tools-v2';
 const CORE = [
   'apps.html', 'index.html', 'privacy.html',
   'style.css', 'app.css', 'manifest.json',
@@ -29,10 +29,33 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin) return;        // الخطوط من جوجل مش بنخزنها
-  if (url.pathname.includes('/apk/')) return;         // ملفات الـAPK مش بتتخزن خالص
+  if (url.origin !== location.origin) return;          // الخطوط من جوجل مش بتتخزن
+  if (url.pathname.includes('/apk/')) return;           // ملفات الـAPK مش بتتخزن خالص
   if (url.pathname.endsWith('.apk')) return;
 
+  const accept = req.headers.get('accept') || '';
+  const isHTML = req.mode === 'navigate' || accept.includes('text/html');
+
+  if (isHTML) {
+    // الصفحات: بنجيب من النت الأول، والكاش بس لو مفيش نت
+    e.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      try {
+        const res = await fetch(req);
+        if (res && res.ok && res.type === 'basic') cache.put(req, res.clone()).catch(() => {});
+        return res;
+      } catch (err) {
+        const cached = await cache.match(req, {ignoreSearch: true});
+        if (cached) return cached;
+        const home = await cache.match('apps.html');
+        if (home) return home;
+        return new Response('مفيش نت ومفيش نسخة محفوظة.', {status: 503, headers: {'Content-Type': 'text/plain; charset=utf-8'}});
+      }
+    })());
+    return;
+  }
+
+  // الأيقونات والـCSS: بنعرض من الكاش فورًا وبنحدث في الخلفية
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const cached = await cache.match(req, {ignoreSearch: true});
@@ -40,10 +63,8 @@ self.addEventListener('fetch', (e) => {
       if (res && res.ok && res.type === 'basic') cache.put(req, res.clone()).catch(() => {});
       return res;
     }).catch(() => null);
-    if (cached) return cached;                          // بنعرض الكاش فورًا وبنحدث في الخلفية
+    if (cached) return cached;
     const res = await network;
-    if (res) return res;
-    const fallback = await cache.match('apps.html');
-    return fallback || new Response('أوفلاين', {status: 503, headers: {'Content-Type': 'text/plain; charset=utf-8'}});
+    return res || new Response('', {status: 504});
   })());
 });
