@@ -3,178 +3,146 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
 <title>تطبيقاتي · ziads-tools</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0a0f1e;
-    --card:#141c33;
-    --line:rgba(255,255,255,.08);
-    --txt:#eef2ff;
-    --muted:#9aa6c7;
+    --bg:#ffffff;
+    --card:#ffffff;
+    --line:#e6e8eb;
+    --txt:#1f2023;
+    --muted:#5f6368;
+    --green:#01875f;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
   body{
-    font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;
+    background:var(--bg);
     color:var(--txt);
-    background:
-      radial-gradient(1100px 560px at 85% -12%, rgba(59,130,246,.28), transparent 62%),
-      radial-gradient(900px 480px at -5% 0%, rgba(34,211,238,.18), transparent 58%),
-      var(--bg);
-    background-attachment:fixed;
-    min-height:100vh;
+    font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;
     -webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:1020px;margin:0 auto;padding:28px 18px 64px}
+  .wrap{max-width:1180px;margin:0 auto;padding:18px 16px 56px}
 
-  /* ===== Header ===== */
-  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:34px}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:.2px}
-  .brand .dot{
-    width:34px;height:34px;border-radius:11px;display:grid;place-items:center;
-    background:linear-gradient(135deg,#3b82f6,#22d3ee);color:#04121f;font-size:17px
-  }
+  /* header */
+  header{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:6px 2px 18px}
+  .titles h1{margin:0;font-size:clamp(21px,3vw,27px);font-weight:800;letter-spacing:-.2px}
+  .titles p{margin:6px 0 0;color:var(--muted);font-size:13.5px;line-height:1.7}
   .back{
-    color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;
-    border:1px solid var(--line);border-radius:999px;padding:8px 16px;
-    background:rgba(255,255,255,.03);transition:.2s
+    flex:none;text-decoration:none;color:var(--muted);font-size:13px;font-weight:700;
+    border:1px solid var(--line);border-radius:999px;padding:8px 15px;background:#fff;transition:.15s
   }
-  .back:hover{color:#fff;border-color:rgba(255,255,255,.28)}
+  .back:hover{background:#f6f7f8;color:var(--txt)}
 
-  .hero h1{font-size:clamp(26px,5vw,40px);line-height:1.25;margin:0 0 10px;font-weight:800}
-  .hero h1 span{background:linear-gradient(90deg,#60a5fa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero p{margin:0;color:var(--muted);font-size:15px;line-height:1.9;max-width:640px}
+  /* grid */
+  .grid{
+    display:grid;gap:14px;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  @media (min-width:620px){ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px} }
+  @media (min-width:900px){ .grid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+  @media (min-width:1180px){ .grid{grid-template-columns:repeat(5,minmax(0,1fr))} }
 
-  /* ===== Cards ===== */
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:30px}
+  /* card */
   .card{
-    position:relative;background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.015)),var(--card);
-    border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;
-    transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
-    overflow:hidden
+    position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;
+    aspect-ratio:1/1;padding:14px 12px 12px;
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    box-shadow:0 1px 2px rgba(16,24,40,.05);
+    transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+    text-decoration:none;color:inherit
   }
-  .card::after{
-    content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;
-    background:radial-gradient(circle,rgba(96,165,250,.16),transparent 70%);pointer-events:none
-  }
-  .card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.22);box-shadow:0 18px 40px -18px rgba(0,0,0,.9)}
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 24px -12px rgba(16,24,40,.35);border-color:#d8dbe0}
 
   .icon{
-    width:60px;height:60px;border-radius:18px;display:grid;place-items:center;margin-bottom:16px;
-    box-shadow:0 10px 24px -12px rgba(0,0,0,.9)
+    width:38%;max-width:96px;aspect-ratio:1/1;margin-top:2px;
+    border-radius:24%;overflow:hidden;flex:none;
+    box-shadow:0 4px 12px -6px rgba(16,24,40,.45);
+    display:grid;place-items:center
   }
-  .icon svg{width:30px;height:30px;stroke:#04121f;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-  .i-game{background:linear-gradient(135deg,#fb7185,#f59e0b)}
-  .i-share{background:linear-gradient(135deg,#34d399,#22d3ee)}
-  .i-phone{background:linear-gradient(135deg,#60a5fa,#a78bfa)}
+  .icon img{width:100%;height:100%;display:block;object-fit:cover}
+  .icon svg{width:100%;height:100%;display:block}
 
-  .card h2{margin:0 0 8px;font-size:20px;font-weight:800}
-  .card .desc{margin:0 0 18px;color:var(--muted);font-size:14px;line-height:1.9;flex:1}
-
-  .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto}
-  .size{
-    font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;
-    padding:6px 12px;white-space:nowrap;background:rgba(255,255,255,.03)
+  .name{
+    margin-top:auto;padding-top:10px;font-size:14.5px;font-weight:700;line-height:1.35;
+    display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;max-width:100%
   }
-  .dl{
-    display:inline-flex;align-items:center;gap:8px;text-decoration:none;
-    background:linear-gradient(135deg,#3b82f6,#22d3ee);color:#04121f;font-weight:800;font-size:15px;
-    padding:12px 20px;border-radius:14px;transition:.18s;box-shadow:0 12px 26px -14px rgba(34,211,238,.9)
-  }
-  .dl svg{width:18px;height:18px;stroke:#04121f;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-  .dl:hover{transform:translateY(-1px);filter:brightness(1.06)}
-  .dl:active{transform:translateY(0)}
+  .meta{margin-top:2px;font-size:11.5px;color:var(--muted);white-space:nowrap}
 
-  /* ===== Note ===== */
+  .btn{
+    margin-top:9px;display:inline-flex;align-items:center;gap:6px;
+    background:var(--green);color:#fff;font-weight:700;font-size:12.5px;
+    padding:7px 16px;border-radius:999px;transition:.15s
+  }
+  .btn svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+  .card:hover .btn{filter:brightness(1.08)}
+
   .note{
-    margin-top:34px;border:1px dashed rgba(255,255,255,.16);border-radius:16px;
-    padding:16px 18px;color:var(--muted);font-size:13.5px;line-height:2;background:rgba(255,255,255,.02)
+    margin-top:26px;padding:14px 16px;border-radius:14px;background:#f6f7f8;border:1px solid var(--line);
+    color:var(--muted);font-size:12.5px;line-height:1.9
   }
-  .note b{color:#dbe4ff}
-  footer{text-align:center;color:#5d6a8c;font-size:12.5px;margin-top:36px}
-
-  @media (max-width:420px){
-    .wrap{padding:20px 14px 48px}
-    .card{padding:18px;border-radius:18px}
-    .dl{padding:11px 16px;font-size:14px}
-  }
+  .note b{color:#3c4043}
+  footer{margin-top:26px;text-align:center;color:#9aa0a6;font-size:11.5px}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <div class="top">
-    <div class="brand"><span class="dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#04121f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M4 12h16M4 17h7"/><path d="M18 15l2 2 2-2"/></svg></span> ziads-tools</div>
+  <header>
+    <div class="titles">
+      <h1>تطبيقاتي</h1>
+      <p>ثلاثة تطبيقات أندرويد من صنعي · تحميل مباشر</p>
+    </div>
     <a class="back" href="index.html">الرئيسية</a>
-  </div>
-
-  <div class="hero">
-    <h1>تطبيقاتي <span>تحميل مباشر</span></h1>
-    <p>تطبيقات أندرويد من صنعي. دوس على زرار التحميل، وبعد ما الملف ينزل افتحه عشان يتثبت على تليفونك.</p>
-  </div>
+  </header>
 
   <div class="grid">
 
-    <!-- كمين -->
-    <div class="card">
-      <div class="icon i-game">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M6 12h4M8 10v4M15 11h.01M17.5 13h.01"/>
-          <path d="M17.5 6.5h-11A4.5 4.5 0 0 0 2 11v4.5A2.5 2.5 0 0 0 6.5 17l1.2-1.5h8.6L17.5 17A2.5 2.5 0 0 0 22 15.5V11a4.5 4.5 0 0 0-4.5-4.5Z"/>
-        </svg>
-      </div>
-      <h2>كمين</h2>
-      <p class="desc">لعبة تصويب ثلاثية الأبعاد في عالم مدينة مفتوح: عربيات، شوارع، ومهمات.</p>
-      <div class="row">
-        <span class="size">16 ميجا · APK</span>
-        <a class="dl" href="apk/kameen-w114.apk" download>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          تحميل
-        </a>
-      </div>
-    </div>
+    <a class="card" href="apk/kameen-w114.apk" download>
+      <span class="icon"><img src="icons/kameen.png" alt="كمين"></span>
+      <span class="name">كمين</span>
+      <span class="meta">لعبة · 16 ميجا</span>
+      <span class="btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg>
+        تحميل
+      </span>
+    </a>
 
-    <!-- شير -->
-    <div class="card">
-      <div class="icon i-share">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/>
-          <path d="M8.3 10.8 15.7 7.3M8.3 13.2l7.4 3.5"/>
-        </svg>
-      </div>
-      <h2>شير</h2>
-      <p class="desc">نقل ملفات بين تليفونين من غير إنترنت، سريع ومباشر.</p>
-      <div class="row">
-        <span class="size">61 ك.ب · APK</span>
-        <a class="dl" href="apk/Shir.apk" download>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          تحميل
-        </a>
-      </div>
-    </div>
+    <a class="card" href="apk/Shir.apk" download>
+      <span class="icon"><img src="icons/shir.png" alt="شير"></span>
+      <span class="name">شير</span>
+      <span class="meta">أدوات · 61 ك.ب</span>
+      <span class="btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg>
+        تحميل
+      </span>
+    </a>
 
-    <!-- تطبيق التليفون -->
-    <div class="card">
-      <div class="icon i-phone">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <rect x="7" y="2.5" width="10" height="19" rx="3"/>
-          <path d="M10.5 5.5h3"/>
-          <path d="M12 18.5h.01"/>
+    <a class="card" href="apk/Phone-iOS-Dialer-1.0.apk" download>
+      <span class="icon">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#a78bfa"/>
+              <stop offset="1" stop-color="#6366f1"/>
+            </linearGradient>
+          </defs>
+          <rect width="100" height="100" fill="url(#pg)"/>
+          <g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M35 28c-3 0-6 3-6 7 0 17 12 29 29 29 4 0 7-3 7-6l-1-6c0-2-2-3-4-3l-6 2c-4-2-8-6-10-10l2-6c0-2-1-4-3-4z" fill="#ffffff" stroke="none"/>
+          </g>
         </svg>
-      </div>
-      <h2>تطبيق التليفون</h2>
-      <p class="desc">واجهة مكالمات وجهات اتصال بشكل الآيفون، على تليفونك الأندرويد.</p>
-      <div class="row">
-        <span class="size">104 ك.ب · APK</span>
-        <a class="dl" href="apk/Phone-iOS-Dialer-1.0.apk" download>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          تحميل
-        </a>
-      </div>
-    </div>
+      </span>
+      <span class="name">تطبيق التليفون</span>
+      <span class="meta">مكالمات · 104 ك.ب</span>
+      <span class="btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg>
+        تحميل
+      </span>
+    </a>
 
   </div>
 
