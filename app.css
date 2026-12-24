@@ -40,3 +40,4 @@ ul.feat li:before{content:"";position:absolute;right:0;top:9px;width:7px;height:
 @media(min-width:620px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}.shot{width:230px}}
 .shots-sec{margin:0 0 16px}
 .shots-title{margin:0 2px 10px;font-size:14px;font-weight:800}
+.shot.is-wide{width:320px}
