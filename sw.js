@@ -1,8 +1,8 @@
 /* service worker: كاش بسيط للصفحات والأيقونات، ومفيش تخزين لملفات الـAPK */
-const CACHE = 'ziads-tools-v5';
+const CACHE = 'ziads-tools-v6';
 const CORE = [
   'index.html', 'privacy.html',
-  'site.css', 'app.css', 'site.js', 'manifest.json',
+  'site.css', 'site-old.css', 'app.css', 'site.js', 'manifest.json',
   'app-salat.html', 'app-shir-2.html', 'app-kameen.html', 'app-dialer.html',
   'app-speed.html', 'app-taqweemi.html', 'app-mushaf.html',
   'icons/kameen.png', 'icons/shir.png', 'icons/salat.png', 'icons/speed.png',
