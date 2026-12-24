@@ -1,5 +1,5 @@
 /* service worker: كاش بسيط للصفحات والأيقونات، ومفيش تخزين لملفات الـAPK */
-const CACHE = 'ziads-tools-v7';
+const CACHE = 'ziads-tools-v8';
 const CORE = [
   'index.html', 'privacy.html',
   'site.css', 'site-old.css', 'app.css', 'site.js', 'manifest.json',
