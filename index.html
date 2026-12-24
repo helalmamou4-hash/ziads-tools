@@ -37,7 +37,7 @@
   <section class="sec" id="games">
     <div class="sec-head">
       <h2>ألعابي</h2>
-      <span>لعبتين</span>
+      <span data-count="games">2 ألعاب</span>
     </div>
     <div class="grid">
       <a class="card" href="app-kameen.html">
@@ -58,7 +58,7 @@
   <section class="sec" id="apps">
     <div class="sec-head">
       <h2>تطبيقاتي</h2>
-      <span>٥ تطبيقات</span>
+      <span data-count="apps">5 تطبيقات</span>
     </div>
     <div class="grid">
       <a class="card" href="app-taqweemi.html">
@@ -94,11 +94,6 @@
     </div>
   </section>
 
-  <!-- ===== مكان إعلان واحد (الصفحة الرئيسية) ===== -->
-  <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
-  <div class="ad-slot" data-ad-slot="home"></div>
-  <!-- ===== نهاية مكان الإعلان ===== -->
-
   <div class="note">
     <b>ملاحظة:</b> التطبيقات مش على جوجل بلاي، فالتليفون هينبهك إنها من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.
   </div>
@@ -112,6 +107,20 @@
     ziads-tools · تطبيقات وألعاب من صنع زياد
   </footer>
 </div>
+<script>
+  (function () {
+    function count(id, one, many, none) {
+      var sec = document.getElementById(id);
+      if (!sec) return;
+      var span = sec.querySelector('.sec-head span');
+      if (!span) return;
+      var n = sec.querySelectorAll('.grid .card').length;
+      span.textContent = n === 0 ? none : n === 1 ? one : n + ' ' + many;
+    }
+    count('games', 'لعبة واحدة', 'ألعاب', 'مفيش ألعاب');
+    count('apps', 'تطبيق واحد', 'تطبيقات', 'مفيش تطبيقات');
+  })();
+</script>
 <script src="site.js"></script>
 </body>
 </html>
