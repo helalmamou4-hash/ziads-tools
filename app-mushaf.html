@@ -2,10 +2,10 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#01875f">
-<title>المصحف · تطبيقات زياد</title>
-<meta name="description" content="المصحف الشريف كامل مع ٨ تفاسير، شغال بدون إنترنت · تحميل مباشر من تطبيقات زياد.">
+<title>المصحف · متجر زياد</title>
+<meta name="description" content="المصحف الشريف كامل بـ٦٢٣٦ آية و٨ تفاسير، شغال بدون إنترنت.">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,90 +17,99 @@
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<div class="wrap">
-
-  <header class="hdr">
-    <div class="brand">
-      <h1>تطبيقاتي</h1>
-      <p>ألعاب وتطبيقات أندرويد من صنع زياد · تحميل مباشر</p>
-    </div>
-    <div class="hdr-actions">
-      <a class="pill" href="index.html">رجوع</a><button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="wrap detail">
+  <header class="hdr hdr-app">
+    <div class="hdr-top">
+      <a class="pill" href="index.html">رجوع</a>
+      <span class="hdr-title">المصحف</span>
+      <button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
     <nav class="menu" id="mainmenu" hidden>
-      <button type="button" data-install>إضافة على الشاشة الرئيسية</button>
-      <a href="index.html#apps">تطبيقاتي</a>
-      <a href="index.html#games">ألعابي</a>
+      <button type="button" data-install>إضافة المتجر على الشاشة الرئيسية</button>
+      <a href="index.html">كل التطبيقات</a>
+      <a href="index.html#games">ألعاب</a>
+      <a href="index.html#islamic">إسلاميات</a>
+      <a href="index.html#tools">أدوات</a>
       <p class="menu-hint" hidden></p>
     </nav>
   </header>
 
   <section class="hero">
     <span class="appicon"><img src="icons/mushaf.png" alt="المصحف"></span>
-    <div>
+    <div class="hero-txt">
       <h1>المصحف</h1>
-      <p class="tag">المصحف الشريف كامل مع ٨ تفاسير، شغال بدون إنترنت</p>
+      <p class="tag">المصحف الشريف كامل بـ٦٢٣٦ آية و٨ تفاسير، شغال بدون إنترنت.</p>
       <div class="chips">
-        <span class="chip">الإصدار 2.0</span>
-        <span class="chip">16.9 ميجا</span>
-        <span class="chip">أندرويد 5.0+</span>
+        <span class="chip2">إسلاميات</span>
+        <span class="chip2">إصدار 2.0</span>
+        <span class="chip2">16.9 ميجا</span>
+        <span class="chip2">أندرويد 5.0+</span>
       </div>
     </div>
   </section>
 
+  <div class="cta">
+    <a class="btn-dl big" href="apk/mushaf.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل الـAPK · 16.9 ميجا</a>
+    <p class="cta-note">نسخة 2.0 · آخر تحديث ٢٤ ديسمبر ٢٠٢٦</p>
+  </div>
+
+  <section class="shots-sec">
+    <h2 class="shots-title">صور من التطبيق</h2>
+    <div class="gallery">
+        <a class="shot" href="shots/mushaf-1.jpg" target="_blank" rel="noopener"><img src="shots/mushaf-1.jpg" alt="صورة من المصحف" loading="lazy"></a>
+        <a class="shot" href="shots/mushaf-2.jpg" target="_blank" rel="noopener"><img src="shots/mushaf-2.jpg" alt="صورة من المصحف" loading="lazy"></a>
+        <a class="shot" href="shots/mushaf-3.jpg" target="_blank" rel="noopener"><img src="shots/mushaf-3.jpg" alt="صورة من المصحف" loading="lazy"></a>
+        <a class="shot" href="shots/mushaf-4.jpg" target="_blank" rel="noopener"><img src="shots/mushaf-4.jpg" alt="صورة من المصحف" loading="lazy"></a>
+    </div>
+  </section>
+
   <!-- ===== مكان إعلان واحد (صفحة المصحف) ===== -->
-  <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
   <div class="ad-slot" data-ad-slot="app-mushaf"></div>
   <!-- ===== نهاية مكان الإعلان ===== -->
 
-  <section class="card">
+  <section class="pcard">
     <h2>عن التطبيق</h2>
-    <p>المصحف الشريف كامل: ١١٤ سورة و٦٢٣٦ آية، والنص القرآني متحقق آية بآية بدون أي اختلاف.</p>
-    <p>فيه ٨ كتب تفسير كاملة (٤٩٨٨٨ مدخل) متطابقة مدخل بمدخل: الميسر، الجلالين، السعدي، ابن كثير، الوسيط، البغوي، القرطبي، الطبري.</p>
-    <p>الفهرس فيه ٦٠٤ صفحة و٣٠ جزء و٦٠ حزب و٢٤٠ ربع، وكمان ٣٧ قصة قرآنية.</p>
-    <p>البحث اتصلح فيه عيب الرجوع والتبويبات، وفيه سجل تنقّل داخلي بيرجعك لأي حتة كنت فيها.</p>
-    <p>التطبيق شغال بدون إنترنت. ولو نسخة الويب فيو على تليفونك قديمة، بيظهر لك رسالة عربية واضحة بدل ما التطبيق يقع.</p>
+        <p>المصحف الشريف كامل: ١١٤ سورة و٦٢٣٦ آية، والنص القرآني متحقق آية بآية بدون أي اختلاف.</p>
+        <p>فيه ٨ كتب تفسير كاملة (٤٩٨٨٨ مدخل) متطابقة مدخل بمدخل: الميسر، الجلالين، السعدي، ابن كثير، الوسيط، البغوي، القرطبي، الطبري.</p>
+        <p>الفهرس فيه ٦٠٤ صفحة و٣٠ جزء و٦٠ حزب و٢٤٠ ربع، وكمان ٣٧ قصة قرآنية.</p>
+        <p>التطبيق شغال بدون إنترنت، وفيه بحث وسجل تنقّل داخلي بيرجعك لأي حتة كنت فيها.</p>
   </section>
 
-  <section class="card">
+  <section class="pcard">
     <h2>المميزات</h2>
     <ul class="feat">
-      <li>١١٤ سورة و٦٢٣٦ آية، نص متحقق آية بآية</li>
-      <li>٨ تفاسير كاملة في مكان واحد</li>
-      <li>فهرس ٦٠٤ صفحة و٣٠ جزء و٦٠ حزب و٢٤٠ ربع</li>
-      <li>٣٧ قصة قرآنية</li>
-      <li>بحث وسجل تنقّل داخلي</li>
-      <li>شغال بدون إنترنت</li>
+        <li>١١٤ سورة و٦٢٣٦ آية، نص متحقق آية بآية</li>
+        <li>٨ تفاسير كاملة في مكان واحد</li>
+        <li>فهرس ٦٠٤ صفحة و٣٠ جزء و٦٠ حزب</li>
+        <li>٣٧ قصة قرآنية</li>
+        <li>بحث وسجل تنقّل داخلي</li>
+        <li>شغال بدون إنترنت</li>
     </ul>
   </section>
 
-  <section class="card">
+  <section class="pcard">
     <h2>بيانات التطبيق</h2>
     <dl class="facts">
+      <div><dt>الإصدار</dt><dd>2.0</dd></div>
       <div><dt>الحجم</dt><dd>16.9 ميجا</dd></div>
       <div><dt>أقل إصدار أندرويد</dt><dd>5.0 وأحدث</dd></div>
-      <div><dt>آخر تحديث</dt><dd>٢٤ ديسمبر ٢٠٢٦</dd></div>
-      <div><dt>الإصدار</dt><dd>2.0</dd></div>
+      <div><dt>اسم الحزمة</dt><dd class="ltr">com.quran.mushaf</dd></div>
     </dl>
   </section>
 
   <div class="dl">
     <p class="warn">نسخة 2.0 دي حزمة جديدة (com.quran.mushaf)، يعني بتتسطّب جنب النسخة القديمة مش فوقها. ركّبها وجرّبها، والنسخة القديمة تفضل زي ما هي لو محتاج بياناتها، وامسحها بعد كده لو مش محتاجها.</p>
-    <a class="dlbtn" href="apk/mushaf.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل الـAPK</a>
-    <p class="warn">التطبيق ده مش منشور على جوجل بلاي، فالتليفون هينبهك إنه من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</p>
+    <p class="warn">التطبيق مش منشور على جوجل بلاي، فالتليفون هينبهك إنه من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</p>
   </div>
-
+  <div class="stickybar"><a class="btn-dl big" href="apk/mushaf.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل · 16.9 ميجا</a></div>
   <div class="card" id="ad-slot">
     <script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/3011a335d2fd81a60e691da545bf6e33"></script>
     <div id="container-3011a335d2fd81a60e691da545bf6e33"></div>
   </div>
   <footer>
-    <p class="dev">مطور الموقع:
-      <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a>
-      <noscript><span class="email-off">فعّل الجافاسكريبت في المتصفح عشان يظهر الإيميل.</span></noscript>
-    </p>
-    <a href="index.html#apps">تطبيقاتي</a> · <a href="index.html#games">ألعابي</a> · <a href="privacy.html">الخصوصية</a><br>
-    ziads-tools · تطبيقات وألعاب من صنع زياد
+    <p class="dev">المتجر من تطوير <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a></p>
+    <a href="index.html">كل التطبيقات</a> · <a href="privacy.html">الخصوصية</a><br>
+    متجر زياد · تطبيقات وألعاب أندرويد من صنع زياد
   </footer>
 </div>
 <script src="site.js"></script>

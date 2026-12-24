@@ -1,11 +1,12 @@
 /* service worker: كاش بسيط للصفحات والأيقونات، ومفيش تخزين لملفات الـAPK */
-const CACHE = 'ziads-tools-v4';
+const CACHE = 'ziads-tools-v5';
 const CORE = [
-  'index.html', 'apps.html', 'privacy.html',
+  'index.html', 'privacy.html',
   'site.css', 'app.css', 'site.js', 'manifest.json',
-  'app-salat.html', 'app-shir.html', 'app-shir-2.html',
-  'app-kameen.html', 'app-dialer.html', 'app-speed.html', 'app-taqweemi.html',
-  'icons/kameen.png', 'icons/shir.png', 'icons/salat.png', 'icons/speed.png', 'icons/taqweemi.png',
+  'app-salat.html', 'app-shir-2.html', 'app-kameen.html', 'app-dialer.html',
+  'app-speed.html', 'app-taqweemi.html', 'app-mushaf.html',
+  'icons/kameen.png', 'icons/shir.png', 'icons/salat.png', 'icons/speed.png',
+  'icons/taqweemi.png', 'icons/mushaf.png', 'icons/dialer.png',
   'icon-192.png', 'icon-512.png'
 ];
 
@@ -21,7 +22,7 @@ self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
     const keys = await caches.keys();
     await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
-    await self.clients.claim();
+    self.clients.claim();
   })());
 });
 
@@ -29,15 +30,14 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin) return;          // الخطوط من جوجل مش بتتخزن
-  if (url.pathname.includes('/apk/')) return;           // ملفات الـAPK مش بتتخزن خالص
+  if (url.origin !== location.origin) return;
+  if (url.pathname.includes('/apk/')) return;
   if (url.pathname.endsWith('.apk')) return;
 
   const accept = req.headers.get('accept') || '';
   const isHTML = req.mode === 'navigate' || accept.includes('text/html');
 
   if (isHTML) {
-    // الصفحات: بنجيب من النت الأول، والكاش بس لو مفيش نت
     e.respondWith((async () => {
       const cache = await caches.open(CACHE);
       try {
@@ -55,7 +55,6 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  // الأيقونات والـCSS: بنعرض من الكاش فورًا وبنحدث في الخلفية
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const cached = await cache.match(req, {ignoreSearch: true});

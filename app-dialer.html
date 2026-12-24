@@ -2,10 +2,10 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#01875f">
-<title>تغيير شاشة الاتصال لشاشة آيفون · تطبيقات زياد</title>
-<meta name="description" content="شاشة اتصال وجهات اتصال بشكل الآيفون · تحميل مباشر من تطبيقات زياد.">
+<title>شاشة الآيفون · متجر زياد</title>
+<meta name="description" content="واجهة تليفون وشاشة اتصال وجهات اتصال بشكل الآيفون، عربي بالكامل.">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,93 +17,90 @@
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<div class="wrap">
-
-  <header class="hdr">
-    <div class="brand">
-      <h1>تطبيقاتي</h1>
-      <p>ألعاب وتطبيقات أندرويد من صنع زياد · تحميل مباشر</p>
-    </div>
-    <div class="hdr-actions">
-      <a class="pill" href="index.html">رجوع</a><button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="wrap detail">
+  <header class="hdr hdr-app">
+    <div class="hdr-top">
+      <a class="pill" href="index.html">رجوع</a>
+      <span class="hdr-title">شاشة الآيفون</span>
+      <button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
     <nav class="menu" id="mainmenu" hidden>
-      <button type="button" data-install>إضافة على الشاشة الرئيسية</button>
-      <a href="index.html#apps">تطبيقاتي</a>
-      <a href="index.html#games">ألعابي</a>
+      <button type="button" data-install>إضافة المتجر على الشاشة الرئيسية</button>
+      <a href="index.html">كل التطبيقات</a>
+      <a href="index.html#games">ألعاب</a>
+      <a href="index.html#islamic">إسلاميات</a>
+      <a href="index.html#tools">أدوات</a>
       <p class="menu-hint" hidden></p>
     </nav>
   </header>
 
   <section class="hero">
-    <span class="appicon"><svg viewBox="0 0 100 100" aria-hidden="true">
-            <defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs>
-            <rect width="100" height="100" fill="url(#pg)"/>
-            <path d="M35 28c-3 0-6 3-6 7 0 17 12 29 29 29 4 0 7-3 7-6l-1-6c0-2-2-3-4-3l-6 2c-4-2-8-6-10-10l2-6c0-2-1-4-3-4z" fill="#ffffff"/>
-          </svg></span>
-    <div>
-      <h1>تغيير شاشة الاتصال لشاشة آيفون</h1>
-      <p class="tag">شاشة اتصال وجهات اتصال بشكل الآيفون</p>
+    <span class="appicon"><img src="icons/dialer.png" alt="شاشة الآيفون"></span>
+    <div class="hero-txt">
+      <h1>شاشة الآيفون</h1>
+      <p class="tag">واجهة تليفون وشاشة اتصال وجهات اتصال بشكل الآيفون، عربي بالكامل.</p>
       <div class="chips">
-        <span class="chip">الإصدار 2.0</span>
-        <span class="chip">4.1 ميجا</span>
-        <span class="chip">أندرويد 8.0+</span>
+        <span class="chip2">أدوات</span>
+        <span class="chip2">إصدار 2.0</span>
+        <span class="chip2">4.1 ميجا</span>
+        <span class="chip2">أندرويد 8.0+</span>
       </div>
     </div>
   </section>
 
-  <!-- ===== مكان إعلان واحد (صفحة تغيير شاشة الاتصال لشاشة آيفون) ===== -->
-  <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
+  <div class="cta">
+    <a class="btn-dl big" href="apk/dialer.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل الـAPK · 4.1 ميجا</a>
+    <p class="cta-note">نسخة 2.0 · آخر تحديث ٢٤ ديسمبر ٢٠٢٦</p>
+  </div>
+
+
+  <!-- ===== مكان إعلان واحد (صفحة شاشة الآيفون) ===== -->
   <div class="ad-slot" data-ad-slot="app-dialer"></div>
   <!-- ===== نهاية مكان الإعلان ===== -->
 
-  <section class="card">
+  <section class="pcard">
     <h2>عن التطبيق</h2>
-    <p><strong>التطبيق ده واجهة تليفون بشكل آيفون ومعاينة شاشة مكالمة، مش بديل لتطبيق التليفون.</strong> المكالمات الحقيقية بتفضل في تطبيق التليفون الأساسي.</p>
-    <p>الواجهة كلها عربية من اليمين للشمال: لوحة أرقام بمفاتيح دايرية، وجهات اتصال، وشاشة مكالمة بشكل الآيفون.</p>
-    <p>الصلاحيات ٣ بس: جهات الاتصال، إجراء مكالمة، والاهتزاز.</p>
-    <p>التطبيق محتاج أندرويد ٨ أو أحدث.</p>
+        <p><b>التطبيق ده واجهة تليفون بشكل آيفون ومعاينة شاشة مكالمة، مش بديل لتطبيق التليفون.</b> المكالمات الحقيقية بتفضل في تطبيق التليفون الأساسي.</p>
+        <p>الواجهة كلها عربية من اليمين للشمال: لوحة أرقام بمفاتيح دايرية، وجهات اتصال، وشاشة مكالمة بشكل الآيفون.</p>
+        <p>الصلاحيات ٣ بس: جهات الاتصال، إجراء مكالمة، والاهتزاز.</p>
+        <p>التطبيق محتاج أندرويد ٨ أو أحدث.</p>
   </section>
 
-  <section class="card">
+  <section class="pcard">
     <h2>المميزات</h2>
     <ul class="feat">
-      <li>واجهة عربية بالكامل من اليمين للشمال</li>
-      <li>شاشة اتصال وجهات اتصال بشكل الآيفون</li>
-      <li>معاينة شاشة مكالمة بشكل الآيفون</li>
-      <li>مفاتيح أرقام دايرية</li>
-      <li>٣ صلاحيات بس</li>
-      <li>حجم ٤.١ ميجا بس، ومحتاج أندرويد ٨ أو أحدث</li>
+        <li>واجهة عربية بالكامل من اليمين للشمال</li>
+        <li>شاشة اتصال وجهات اتصال بشكل الآيفون</li>
+        <li>معاينة شاشة مكالمة بشكل الآيفون</li>
+        <li>مفاتيح أرقام دايرية</li>
+        <li>٣ صلاحيات بس</li>
+        <li>حجم ٤.١ ميجا</li>
     </ul>
   </section>
 
-  <section class="card">
+  <section class="pcard">
     <h2>بيانات التطبيق</h2>
     <dl class="facts">
+      <div><dt>الإصدار</dt><dd>2.0</dd></div>
       <div><dt>الحجم</dt><dd>4.1 ميجا</dd></div>
       <div><dt>أقل إصدار أندرويد</dt><dd>8.0 وأحدث</dd></div>
-      <div><dt>آخر تحديث</dt><dd>٢٤ ديسمبر ٢٠٢٦</dd></div>
-      <div><dt>الإصدار</dt><dd>2.0</dd></div>
+      <div><dt>اسم الحزمة</dt><dd class="ltr">com.iosphone.dialer</dd></div>
     </dl>
   </section>
 
   <div class="dl">
-    <p class="warn">تنبيه: التطبيق ده واجهة ومعاينة بشكل آيفون، مش بديل لتطبيق التليفون. المكالمات الحقيقية بتفضل في تطبيق التليفون الأساسي.</p>
-    <a class="dlbtn" href="apk/dialer.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل الـAPK</a>
-    <p class="warn">التطبيق ده مش منشور على جوجل بلاي، فالتليفون هينبهك إنه من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</p>
+    <p class="warn">التطبيق ده واجهة ومعاينة، مش بديل لتطبيق التليفون.</p>
+    <p class="warn">التطبيق مش منشور على جوجل بلاي، فالتليفون هينبهك إنه من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</p>
   </div>
-
+  <div class="stickybar"><a class="btn-dl big" href="apk/dialer.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل · 4.1 ميجا</a></div>
   <div class="card" id="ad-slot">
     <script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/3011a335d2fd81a60e691da545bf6e33"></script>
     <div id="container-3011a335d2fd81a60e691da545bf6e33"></div>
   </div>
   <footer>
-    <p class="dev">مطور الموقع:
-      <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a>
-      <noscript><span class="email-off">فعّل الجافاسكريبت في المتصفح عشان يظهر الإيميل.</span></noscript>
-    </p>
-    <a href="index.html#apps">تطبيقاتي</a> · <a href="index.html#games">ألعابي</a> · <a href="privacy.html">الخصوصية</a><br>
-    ziads-tools · تطبيقات وألعاب من صنع زياد
+    <p class="dev">المتجر من تطوير <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a></p>
+    <a href="index.html">كل التطبيقات</a> · <a href="privacy.html">الخصوصية</a><br>
+    متجر زياد · تطبيقات وألعاب أندرويد من صنع زياد
   </footer>
 </div>
 <script src="site.js"></script>

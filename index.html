@@ -2,10 +2,10 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#01875f">
-<title>تطبيقاتي · ziads-tools</title>
-<meta name="description" content="ألعاب وتطبيقات أندرويد من صنع زياد، تحميل مباشر.">
+<title>متجر زياد · تطبيقات وألعاب أندرويد</title>
+<meta name="description" content="متجر زياد: تطبيقات وألعاب أندرويد من صنع زياد، تحميل مباشر.">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,115 +14,195 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"></noscript>
 <link rel="stylesheet" href="site.css">
+
 </head>
 <body>
 <div class="wrap">
-
   <header class="hdr">
-    <div class="brand">
-      <h1>تطبيقاتي</h1>
-      <p>ألعاب وتطبيقات أندرويد من صنع زياد · تحميل مباشر</p>
+    <div class="hdr-top">
+      <div class="brand">
+        <h1>متجر زياد</h1>
+        <p>تطبيقات وألعاب أندرويد من صنع زياد</p>
+      </div>
+      <div class="hdr-actions">
+        <button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
     </div>
-    <div class="hdr-actions">
-      <button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" placeholder="دوّر على تطبيق أو لعبة" autocomplete="off" aria-label="بحث">
+    </div>
+    <div class="chips" id="cats">
+      <button class="chip is-on" type="button" data-cat="all">الكل</button>
+      <button class="chip" type="button" data-cat="games">ألعاب</button>
+      <button class="chip" type="button" data-cat="islamic">إسلاميات</button>
+      <button class="chip" type="button" data-cat="tools">أدوات</button>
     </div>
     <nav class="menu" id="mainmenu" hidden>
-      <button type="button" data-install>إضافة على الشاشة الرئيسية</button>
-      <a href="#apps">تطبيقاتي</a>
-      <a href="#games">ألعابي</a>
+      <button type="button" data-install>إضافة المتجر على الشاشة الرئيسية</button>
+      <a href="index.html">كل التطبيقات</a>
+      <a href="index.html#games">ألعاب</a>
+      <a href="index.html#islamic">إسلاميات</a>
+      <a href="index.html#tools">أدوات</a>
       <p class="menu-hint" hidden></p>
     </nav>
   </header>
 
-  <section class="sec" id="games">
-    <div class="sec-head">
-      <h2>ألعابي</h2>
-      <span>لعبتين</span>
-    </div>
-    <div class="grid">
-      <a class="card" href="app-kameen.html">
-        <span class="icon"><img src="icons/kameen.png" alt="كمين"></span>
-        <span class="name">كمين</span>
-        <span class="meta">لعبة تصويب ثلاثية الأبعاد · 16 ميجا</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-speed.html">
-        <span class="icon"><img src="icons/speed.png" alt="لعبة سباق عربيات"></span>
-        <span class="name">لعبة سباق عربيات</span>
-        <span class="meta">٦ عربيات و٣ حلبات · 6.3 ميجا · أندرويد 5+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-    </div>
-  </section>
+  <a class="promo" href="app-salat.html">
+    <span class="promo-icon"><img src="icons/salat.png" alt="مواقيت الصلاة والأذان"></span>
+    <span class="promo-txt">
+      <span class="promo-tag">مختار لك</span>
+      <span class="promo-name">مواقيت الصلاة والأذان</span>
+      <span class="promo-short">مواقيت الصلاة الخمسة والشروق بدون إنترنت، بأصوات أذان حقيقية وقبلة.</span>
+    </span>
+    <span class="promo-go">شوف</span>
+  </a>
 
-  <section class="sec" id="apps">
-    <div class="sec-head">
-      <h2>تطبيقاتي</h2>
-      <span>٥ تطبيقات</span>
-    </div>
-    <div class="grid">
-      <a class="card" href="app-taqweemi.html">
-        <span class="icon"><img src="icons/taqweemi.png" alt="تقويمي"></span>
-        <span class="name">تقويمي</span>
-        <span class="meta">تقويم شهري وهجري · 411 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-salat.html" title="مواقيت الصلاة الخمسة والشروق محسوبة على الجهاز من غير إنترنت خالص، الهيئة المصرية العامة للمساحة و٩ طرق حساب، أصوات أذان حقيقية تختار منها، تقويم شهري، وقبلة ببوصلة الموبايل.">
-        <span class="icon"><img src="icons/salat.png" alt="مواقيت الصلاة والأذان"></span>
-        <span class="name">مواقيت الصلاة والأذان</span>
-        <span class="meta">مواقيت الصلاة بدون إنترنت · 16.4 ميجا · أندرويد 5+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-mushaf.html">
-        <span class="icon"><img src="icons/mushaf.png" alt="المصحف"></span>
-        <span class="name">المصحف</span>
-        <span class="meta">مصحف كامل بـ٨ تفاسير · 16.9 ميجا · أندرويد 5+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-shir-2.html">
-        <span class="icon"><img src="icons/shir.png" alt="شير 2.1"></span>
-        <span class="name">شير 2.1</span>
-        <span class="meta">نقل ملفات على نفس الشبكة · 79 كيلو · أندرويد 5+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-dialer.html">
-        <span class="icon"><svg viewBox="0 0 100 100" aria-hidden="true">
-          <defs>
-            <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#a78bfa"/>
-              <stop offset="1" stop-color="#6366f1"/>
-            </linearGradient>
-          </defs>
-          <rect width="100" height="100" fill="url(#pg)"/>
-          <path d="M35 28c-3 0-6 3-6 7 0 17 12 29 29 29 4 0 7-3 7-6l-1-6c0-2-2-3-4-3l-6 2c-4-2-8-6-10-10l2-6c0-2-1-4-3-4z" fill="#ffffff"/>
-        </svg></span>
-        <span class="name">تغيير شاشة الاتصال لشاشة آيفون</span>
-        <span class="meta">شاشة اتصال بشكل الآيفون · 4.1 ميجا</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-    </div>
-  </section>
+  <div class="sec-head"><h2 id="sec-title">كل التطبيقات</h2><span id="count">٧ تطبيقات</span></div>
+  <div class="grid" id="grid">
+      <article class="acard" data-cat="islamic" data-name="مواقيت الصلاة والأذان مواقيت الصلاة الخمسة والشروق بدون إنترنت، بأصوات أذان حقيقية وقبلة.">
+        <a class="acard-main" href="app-salat.html">
+          
+          <span class="acard-row">
+            <span class="acard-icon"><img src="icons/salat.png" alt="مواقيت الصلاة والأذان" loading="lazy"></span>
+            <span class="acard-txt">
+              <span class="acard-name">مواقيت الصلاة والأذان</span>
+              <span class="acard-short">مواقيت الصلاة الخمسة والشروق بدون إنترنت، بأصوات أذان حقيقية وقبلة.</span>
+              <span class="acard-meta">16.4 ميجا · إصدار 2.3 · أندرويد 5.0+</span>
+            </span>
+          </span>
+        </a>
+        <span class="acard-btns">
+          <a class="btn-dl" href="apk/salat.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل</a>
+          <a class="btn-ghost" href="app-salat.html">التفاصيل</a>
+        </span>
+      </article>
+
+      <article class="acard" data-cat="islamic" data-name="المصحف المصحف الشريف كامل بـ٦٢٣٦ آية و٨ تفاسير، شغال بدون إنترنت.">
+        <a class="acard-main" href="app-mushaf.html">
+          
+          <span class="acard-row">
+            <span class="acard-icon"><img src="icons/mushaf.png" alt="المصحف" loading="lazy"></span>
+            <span class="acard-txt">
+              <span class="acard-name">المصحف</span>
+              <span class="acard-short">المصحف الشريف كامل بـ٦٢٣٦ آية و٨ تفاسير، شغال بدون إنترنت.</span>
+              <span class="acard-meta">16.9 ميجا · إصدار 2.0 · أندرويد 5.0+</span>
+            </span>
+          </span>
+        </a>
+        <span class="acard-btns">
+          <a class="btn-dl" href="apk/mushaf.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل</a>
+          <a class="btn-ghost" href="app-mushaf.html">التفاصيل</a>
+        </span>
+      </article>
+
+      <article class="acard" data-cat="tools" data-name="تقويمي تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول.">
+        <a class="acard-main" href="app-taqweemi.html">
+          
+          <span class="acard-row">
+            <span class="acard-icon"><img src="icons/taqweemi.png" alt="تقويمي" loading="lazy"></span>
+            <span class="acard-txt">
+              <span class="acard-name">تقويمي</span>
+              <span class="acard-short">تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول.</span>
+              <span class="acard-meta">411 كيلو · إصدار 1.1 · أندرويد 8.0+</span>
+            </span>
+          </span>
+        </a>
+        <span class="acard-btns">
+          <a class="btn-dl" href="apk/taqweemi.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل</a>
+          <a class="btn-ghost" href="app-taqweemi.html">التفاصيل</a>
+        </span>
+      </article>
+
+      <article class="acard" data-cat="tools" data-name="شير نقل ملفات من موبايلك لموبايل تاني على نفس الشبكة، بدون كابل وبدون إنترنت.">
+        <a class="acard-main" href="app-shir-2.html">
+          
+          <span class="acard-row">
+            <span class="acard-icon"><img src="icons/shir.png" alt="شير" loading="lazy"></span>
+            <span class="acard-txt">
+              <span class="acard-name">شير</span>
+              <span class="acard-short">نقل ملفات من موبايلك لموبايل تاني على نفس الشبكة، بدون كابل وبدون إنترنت.</span>
+              <span class="acard-meta">79 كيلو · إصدار 2.1 · أندرويد 5.0+</span>
+            </span>
+          </span>
+        </a>
+        <span class="acard-btns">
+          <a class="btn-dl" href="apk/shir.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل</a>
+          <a class="btn-ghost" href="app-shir-2.html">التفاصيل</a>
+        </span>
+      </article>
+
+      <article class="acard" data-cat="tools" data-name="شاشة الآيفون واجهة تليفون وشاشة اتصال وجهات اتصال بشكل الآيفون، عربي بالكامل.">
+        <a class="acard-main" href="app-dialer.html">
+          
+          <span class="acard-row">
+            <span class="acard-icon"><img src="icons/dialer.png" alt="شاشة الآيفون" loading="lazy"></span>
+            <span class="acard-txt">
+              <span class="acard-name">شاشة الآيفون</span>
+              <span class="acard-short">واجهة تليفون وشاشة اتصال وجهات اتصال بشكل الآيفون، عربي بالكامل.</span>
+              <span class="acard-meta">4.1 ميجا · إصدار 2.0 · أندرويد 8.0+</span>
+            </span>
+          </span>
+        </a>
+        <span class="acard-btns">
+          <a class="btn-dl" href="apk/dialer.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل</a>
+          <a class="btn-ghost" href="app-dialer.html">التفاصيل</a>
+        </span>
+      </article>
+
+      <article class="acard" data-cat="games" data-name="كمين لعبة تصويب ثلاثية الأبعاد بمدينة مفتوحة، عربيات وأسلحة، أوفلاين.">
+        <a class="acard-main" href="app-kameen.html">
+          
+          <span class="acard-row">
+            <span class="acard-icon"><img src="icons/kameen.png" alt="كمين" loading="lazy"></span>
+            <span class="acard-txt">
+              <span class="acard-name">كمين</span>
+              <span class="acard-short">لعبة تصويب ثلاثية الأبعاد بمدينة مفتوحة، عربيات وأسلحة، أوفلاين.</span>
+              <span class="acard-meta">16 ميجا · إصدار 118.0 · أندرويد 5.0+</span>
+            </span>
+          </span>
+        </a>
+        <span class="acard-btns">
+          <a class="btn-dl" href="apk/kameen.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل</a>
+          <a class="btn-ghost" href="app-kameen.html">التفاصيل</a>
+        </span>
+      </article>
+
+      <article class="acard" data-cat="games" data-name="لعبة سباق عربيات سباق ثلاثي الأبعاد: ٦ عربيات و٣ حلبات و٤ منافسين.">
+        <a class="acard-main" href="app-speed.html">
+          
+          <span class="acard-row">
+            <span class="acard-icon"><img src="icons/speed.png" alt="لعبة سباق عربيات" loading="lazy"></span>
+            <span class="acard-txt">
+              <span class="acard-name">لعبة سباق عربيات</span>
+              <span class="acard-short">سباق ثلاثي الأبعاد: ٦ عربيات و٣ حلبات و٤ منافسين.</span>
+              <span class="acard-meta">6.3 ميجا · إصدار 1.2 · أندرويد 5.0+</span>
+            </span>
+          </span>
+        </a>
+        <span class="acard-btns">
+          <a class="btn-dl" href="apk/speed.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل</a>
+          <a class="btn-ghost" href="app-speed.html">التفاصيل</a>
+        </span>
+      </article>
+  </div>
+  <p class="empty" id="empty" hidden>مفيش تطبيق بالاسم ده. جرّب كلمة تانية.</p>
 
   <!-- ===== مكان إعلان واحد (الصفحة الرئيسية) ===== -->
-  <!-- سيب المكان ده فاضي. لما تحب تحط إعلان، حط كود الإعلان جوه الـdiv اللي تحت وهيبان لوحده. -->
   <div class="ad-slot" data-ad-slot="home"></div>
   <!-- ===== نهاية مكان الإعلان ===== -->
 
   <div class="note">
-    <b>ملاحظة:</b> التطبيقات مش على جوجل بلاي، فالتليفون هينبهك إنها من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.
+    <b>قبل التثبيت:</b> التطبيقات مش على جوجل بلاي، فالتليفون هينبهك إنها من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.
   </div>
-
   <div class="card" id="ad-slot">
     <script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/3011a335d2fd81a60e691da545bf6e33"></script>
     <div id="container-3011a335d2fd81a60e691da545bf6e33"></div>
   </div>
   <footer>
-    <p class="dev">مطور الموقع:
-      <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a>
-      <noscript><span class="email-off">فعّل الجافاسكريبت في المتصفح عشان يظهر الإيميل.</span></noscript>
-    </p>
-    <a href="index.html#apps">تطبيقاتي</a> · <a href="index.html#games">ألعابي</a> · <a href="privacy.html">الخصوصية</a><br>
-    ziads-tools · تطبيقات وألعاب من صنع زياد
+    <p class="dev">المتجر من تطوير <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a></p>
+    <a href="index.html">كل التطبيقات</a> · <a href="privacy.html">الخصوصية</a><br>
+    متجر زياد · تطبيقات وألعاب أندرويد من صنع زياد
   </footer>
 </div>
 <script src="site.js"></script>
