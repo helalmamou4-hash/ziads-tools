@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="store-preview.css">
+<link rel="stylesheet" href="ads.css">
 </head>
 <body>
 <header class="site-header" id="top">
@@ -33,6 +34,21 @@
   </div>
 </header>
 <main class="page-shell">
+<div class="ad-slot">
+  <span class="ad-tag">إعلان</span>
+  <div class="ad-box">
+    <script>
+    (function(){
+      var m = window.matchMedia('(max-width:760px)').matches;
+      var k = m ? 'cff30ce6df01788d2b58e7e03961cb91' : 'f813de96343fd6fcd20a160b363e34a4';
+      var w = m ? 320 : 728, h = m ? 50 : 90;
+      document.write('<scr'+'ipt>atOptions={key:"'+k+'",format:"iframe",height:'+h+',width:'+w+',params:{}};</scr'+'ipt>');
+      document.write('<scr'+'ipt data-cfasync="false" src="https://bellnewyork.org/22/'+k+'"></scr'+'ipt>');
+    })();
+    </script>
+  </div>
+</div>
+
   <section class="hero" aria-labelledby="hero-title">
     <p class="eyebrow"><span class="eyebrow-name" dir="ltr">Ziad Soliman Mahmoud</span> <span class="eyebrow-dot">·</span> تطبيقات أندرويد موثوقة</p>
     <h1 id="hero-title">ziads-tools <span>·</span> تطبيقاتي</h1>

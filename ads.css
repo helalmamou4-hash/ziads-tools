@@ -1,0 +1,11 @@
+/* ===== إعلانات ===== */
+.ad-slot{margin:16px 0 18px;padding:0}
+.detail-layout>.ad-slot{grid-column:1/-1}
+.detail-layout>.ad-slot .ad-box{border:1px solid var(--line);border-radius:var(--radius);background:#151a20}
+.ad-slot .ad-tag{display:block;font-size:10px;letter-spacing:.3px;color:#6d7683;margin:0 2px 5px}
+.ad-slot .ad-box{display:flex;align-items:center;justify-content:center;min-height:90px;overflow:hidden}
+.ad-slot .ad-box iframe{max-width:100%;border:0}
+@media (max-width:760px){
+  .ad-slot{margin:14px 0 16px}
+  .ad-slot .ad-box{min-height:50px}
+}
