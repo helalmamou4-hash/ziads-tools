@@ -3,193 +3,239 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#01875f">
+<meta name="theme-color" content="#111318">
 <title>تطبيقاتي · ziads-tools</title>
 <meta name="description" content="ألعاب وتطبيقات أندرويد من صنع زياد، تحميل مباشر.">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"></noscript>
-<link rel="stylesheet" href="site-old.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="store-preview.css">
 </head>
 <body>
-<div class="wrap">
-
-  <header class="hdr">
-    <div class="brand">
-      <h1>تطبيقاتي</h1>
-      <p>ألعاب وتطبيقات أندرويد من صنع زياد · تحميل مباشر</p>
-    </div>
-    <div class="hdr-actions">
-      <button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    </div>
-    <nav class="menu" id="mainmenu" hidden>
-      <button type="button" data-install>إضافة على الشاشة الرئيسية</button>
-      <a href="#games">ألعابي</a>
-      <a href="#islamic">إسلاميات</a>
-      <a href="#tools">أدوات</a>
-      <p class="menu-hint" hidden></p>
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="ziads-tools الرئيسية">
+      <img src="icon-192.png" alt="">
+      <span class="brand-copy"><small class="brand-owner" dir="ltr">Ziad Soliman Mahmoud</small><strong>تطبيقاتي <b>·</b> ziads-tools</strong><small>معرض وتطبيقات أندرويد من صنع زياد</small></span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a class="nav-link is-active" href="#top">الرئيسية</a>
+      <a class="nav-link" href="#apps">تطبيقاتي</a>
+      <a class="nav-link" href="#apps" data-nav-filter="tools">الأدوات</a>
+      <a class="nav-link" href="#developer">حول المطور</a>
     </nav>
-  </header>
-
-  <div class="note" style="margin:0 0 18px">
-    <b>آخر تحديث:</b> ٢٧ ديسمبر ٢٠٢٦ · كمين 1.29، Speed 1.4، الخزنة 1.3، NeoPlayer 1.14، ذكاء 5.5، ScanPDF Pro 1.0g، قفل التطبيقات 1.0g.
+    <div class="header-tools">
+      <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.2 4.2"/></svg><input id="store-search" type="search" placeholder="ابحث عن تطبيق أو لعبة..." autocomplete="off" aria-label="ابحث عن تطبيق"></label>
+      <button class="install-btn" type="button" data-install>ثبّت التطبيق</button>
+    </div>
   </div>
-
-  <section class="sec" id="games">
-    <div class="sec-head">
-      <h2>ألعابي</h2>
-      <span data-count="games">لعبتين</span>
-    </div>
-    <div class="grid">
-      <a class="card" href="app-kameen.html">
-        <span class="icon"><img src="icons/kameen.png" alt="كمين"></span>
-        <span class="name">كمين</span>
-        <span class="meta">لعبة تصويب ثلاثية الأبعاد · إصدار 1.29 · 16.5 ميجا</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-speed.html">
-        <span class="icon"><img src="icons/speed.png" alt="لعبة سباق عربيات"></span>
-        <span class="name">لعبة سباق عربيات</span>
-        <span class="meta">٦ عربيات و٣ حلبات · إصدار 1.4 · 6.3 ميجا · أندرويد 5+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
+</header>
+<main class="page-shell">
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="eyebrow"><span class="eyebrow-name" dir="ltr">Ziad Soliman Mahmoud</span> <span class="eyebrow-dot">·</span> تطبيقات أندرويد موثوقة</p>
+    <h1 id="hero-title">ziads-tools <span>·</span> تطبيقاتي</h1>
+    <p class="hero-copy">ألعاب وتطبيقات أندرويد من صنع زياد · تحميل مباشر ومجاني</p>
+    <div class="filters" id="category-filters" role="group" aria-label="اختيار فئة التطبيقات">
+      <button class="filter-chip is-selected" type="button" data-filter="all" aria-pressed="true">الكل</button>
+      <button class="filter-chip" type="button" data-filter="games" aria-pressed="false">ألعاب</button>
+      <button class="filter-chip" type="button" data-filter="islamic" aria-pressed="false">إسلاميات</button>
+      <button class="filter-chip" type="button" data-filter="tools" aria-pressed="false">أدوات</button>
+      <button class="filter-chip" type="button" data-filter="ai" aria-pressed="false">ذكاء اصطناعي</button>
     </div>
   </section>
-
-  <section class="sec" id="islamic">
-    <div class="sec-head">
-      <h2>إسلاميات</h2>
-      <span data-count="islamic">تطبيقين</span>
-    </div>
-    <div class="grid">
-      <a class="card" href="app-mushaf.html">
-        <span class="icon"><img src="icons/mushaf.png" alt="المصحف"></span>
-        <span class="name">المصحف</span>
-        <span class="meta">مصحف كامل بـ٨ تفاسير · 16.9 ميجا · أندرويد 5+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
+  <section class="catalog" id="apps" aria-labelledby="catalog-title">
+    <div class="catalog-heading"><div><p class="section-kicker">اختار اللي يناسبك</p><h2 id="catalog-title">كل التطبيقات</h2></div><span class="result-count" id="result-count">16 تطبيق</span></div>
+    <div class="apps-grid" id="apps-grid">
+<article class="app-card" data-category="games" data-search="كمين لعبة تصويب ثلاثية الأبعاد بمدينة مفتوحة، عربيات وأسلحة، أوفلاين. ألعاب">
+      <a class="card-main" href="app-kameen.html" aria-label="تفاصيل تطبيق كمين">
+        <span class="app-icon"><img src="icons/kameen.png" alt="أيقونة كمين" loading="lazy"></span>
+        <span class="app-name">كمين</span>
+        <span class="app-desc">لعبة تصويب ثلاثية الأبعاد بمدينة مفتوحة، عربيات وأسلحة، أوفلاين.</span>
       </a>
-      <a class="card" href="app-salat.html" title="مواقيت الصلاة الخمسة والشروق محسوبة على الجهاز من غير إنترنت خالص، الهيئة المصرية العامة للمساحة و٩ طرق حساب، أصوات أذان حقيقية تختار منها، تقويم شهري، وقبلة ببوصلة الموبايل.">
-        <span class="icon"><img src="icons/salat.png" alt="مواقيت الصلاة والأذان"></span>
-        <span class="name">مواقيت الصلاة والأذان</span>
-        <span class="meta">مواقيت الصلاة بدون إنترنت · 16.4 ميجا · أندرويد 5+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
+      <div class="app-meta"><span>إصدار 1.29</span><span class="meta-dot">·</span><span>16.5 ميجا</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/kameen.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="games" data-search="لعبة سباق عربيات سباق ثلاثي الأبعاد: ٦ عربيات و٣ حلبات و٤ منافسين. ألعاب">
+      <a class="card-main" href="app-speed.html" aria-label="تفاصيل تطبيق لعبة سباق عربيات">
+        <span class="app-icon"><img src="icons/speed.png" alt="أيقونة لعبة سباق عربيات" loading="lazy"></span>
+        <span class="app-name">لعبة سباق عربيات</span>
+        <span class="app-desc">سباق ثلاثي الأبعاد: ٦ عربيات و٣ حلبات و٤ منافسين.</span>
       </a>
+      <div class="app-meta"><span>إصدار 1.4</span><span class="meta-dot">·</span><span>6.3 ميجا</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/speed.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="islamic" data-search="المصحف المصحف الشريف كامل بـ٦٢٣٦ آية و٨ تفاسير، شغال بدون إنترنت. إسلاميات">
+      <a class="card-main" href="app-mushaf.html" aria-label="تفاصيل تطبيق المصحف">
+        <span class="app-icon"><img src="icons/mushaf.png" alt="أيقونة المصحف" loading="lazy"></span>
+        <span class="app-name">المصحف</span>
+        <span class="app-desc">المصحف الشريف كامل بـ٦٢٣٦ آية و٨ تفاسير، شغال بدون إنترنت.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 2.2</span><span class="meta-dot">·</span><span>16.9 ميجا</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/mushaf.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="islamic" data-search="مواقيت الصلاة والأذان مواقيت الصلاة الخمسة والشروق بدون إنترنت، بأصوات أذان حقيقية وقبلة. إسلاميات">
+      <a class="card-main" href="app-salat.html" aria-label="تفاصيل تطبيق مواقيت الصلاة والأذان">
+        <span class="app-icon"><img src="icons/salat.png" alt="أيقونة مواقيت الصلاة والأذان" loading="lazy"></span>
+        <span class="app-name">مواقيت الصلاة والأذان</span>
+        <span class="app-desc">مواقيت الصلاة الخمسة والشروق بدون إنترنت، بأصوات أذان حقيقية وقبلة.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 2.3</span><span class="meta-dot">·</span><span>16.4 ميجا</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/salat.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="متصفح متصفح بمحرك فايرفوكس جواه، عربي وإنجليزي، مانع إعلانات وتتبع، تبويبات، وضع قراءة، ومزامنة. أدوات">
+      <a class="card-main" href="app-motasfa7.html" aria-label="تفاصيل تطبيق متصفح">
+        <span class="app-icon"><img src="icon_192-0f5b328b.png" alt="أيقونة متصفح" loading="lazy"></span>
+        <span class="app-name">متصفح</span>
+        <span class="app-desc">متصفح بمحرك فايرفوكس جواه، عربي وإنجليزي، مانع إعلانات وتتبع، تبويبات، وضع قراءة، ومزامنة.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.5</span><span class="meta-dot">·</span><span>84.8 ميجا</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="https://motasfa7.web.app/dl/motasfa7-1-5" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="ai" data-search="ذكاء مساعد ذكاء اصطناعي بالعربي المصري، بيرد رد كامل ويفكر قبل ما يجاوب، ومحادثاته مشفرة على تليفونك. ذكاء اصطناعي">
+      <a class="card-main" href="app-zaka.html" aria-label="تفاصيل تطبيق ذكاء">
+        <span class="app-icon"><img src="icons/zaka.png" alt="أيقونة ذكاء" loading="lazy"></span>
+        <span class="app-name">ذكاء</span>
+        <span class="app-desc">مساعد ذكاء اصطناعي بالعربي المصري، بيرد رد كامل ويفكر قبل ما يجاوب، ومحادثاته مشفرة على تليفونك.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 5.5</span><span class="meta-dot">·</span><span>86 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/zaka.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="NeoPlayer مشغل فيديو عربي خفيف بيفتح MKV و MP4، وفيه ترجمة وإيماءات وقفل وسرعة. أدوات">
+      <a class="card-main" href="app-neoplayer.html" aria-label="تفاصيل تطبيق NeoPlayer">
+        <span class="app-icon"><img src="icons/neoplayer.png" alt="أيقونة NeoPlayer" loading="lazy"></span>
+        <span class="app-name">NeoPlayer</span>
+        <span class="app-desc">مشغل فيديو عربي خفيف بيفتح MKV و MP4، وفيه ترجمة وإيماءات وقفل وسرعة.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.14</span><span class="meta-dot">·</span><span>15.7 ميجا</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/neoplayer.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="شير نقل ملفات من موبايلك لموبايل تاني على نفس الشبكة، بدون كابل وبدون إنترنت. أدوات">
+      <a class="card-main" href="app-shir-2.html" aria-label="تفاصيل تطبيق شير">
+        <span class="app-icon"><img src="icons/shir.png" alt="أيقونة شير" loading="lazy"></span>
+        <span class="app-name">شير</span>
+        <span class="app-desc">نقل ملفات من موبايلك لموبايل تاني على نفس الشبكة، بدون كابل وبدون إنترنت.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 4.4</span><span class="meta-dot">·</span><span>377 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/shir.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="الخزنة خزنة مشفّرة لملفاتك على تليفونك، مقفولة بكلمة سر انت اللي بتختارها. أدوات">
+      <a class="card-main" href="app-khazna.html" aria-label="تفاصيل تطبيق الخزنة">
+        <span class="app-icon"><img src="icons/khazna.png" alt="أيقونة الخزنة" loading="lazy"></span>
+        <span class="app-name">الخزنة</span>
+        <span class="app-desc">خزنة مشفّرة لملفاتك على تليفونك، مقفولة بكلمة سر انت اللي بتختارها.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.3</span><span class="meta-dot">·</span><span>54 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/khazna.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="ScanPDF Pro تصوير المستندات وتحويلها PDF واضح، ودمج كذا مسح في ملف واحد. أدوات">
+      <a class="card-main" href="app-scanpdf.html" aria-label="تفاصيل تطبيق ScanPDF Pro">
+        <span class="app-icon"><img src="icons/scanpdf.png" alt="أيقونة ScanPDF Pro" loading="lazy"></span>
+        <span class="app-name">ScanPDF Pro</span>
+        <span class="app-desc">تصوير المستندات وتحويلها PDF واضح، ودمج كذا مسح في ملف واحد.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.0g</span><span class="meta-dot">·</span><span>665 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/scanpdf.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="حافظ حالات الواتساب تحميل صور وفيديوهات حالات الواتساب للاستوديو بضغطة، من غير علامة مائية. أدوات">
+      <a class="card-main" href="app-status-saver.html" aria-label="تفاصيل تطبيق حافظ حالات الواتساب">
+        <span class="app-icon"><img src="icons/status-saver.png" alt="أيقونة حافظ حالات الواتساب" loading="lazy"></span>
+        <span class="app-name">حافظ حالات الواتساب</span>
+        <span class="app-desc">تحميل صور وفيديوهات حالات الواتساب للاستوديو بضغطة، من غير علامة مائية.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.0</span><span class="meta-dot">·</span><span>427 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/status-saver.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="قفل التطبيقات قفل التطبيقات بالرمز أو البصمة، سيلفي المتطفل، وخزنة صور مخفية جوه التطبيق. أدوات">
+      <a class="card-main" href="app-applock.html" aria-label="تفاصيل تطبيق قفل التطبيقات">
+        <span class="app-icon"><img src="icons/applock.png" alt="أيقونة قفل التطبيقات" loading="lazy"></span>
+        <span class="app-name">قفل التطبيقات</span>
+        <span class="app-desc">قفل التطبيقات بالرمز أو البصمة، سيلفي المتطفل، وخزنة صور مخفية جوه التطبيق.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.0g</span><span class="meta-dot">·</span><span>332 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/applock.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="منظف الواتساب مسح الملفات المكررة في واتساب وتوفير مساحة، من غير ما يلمس أي محادثة. أدوات">
+      <a class="card-main" href="app-wa-cleaner.html" aria-label="تفاصيل تطبيق منظف الواتساب">
+        <span class="app-icon"><img src="icons/wa-cleaner.png" alt="أيقونة منظف الواتساب" loading="lazy"></span>
+        <span class="app-name">منظف الواتساب</span>
+        <span class="app-desc">مسح الملفات المكررة في واتساب وتوفير مساحة، من غير ما يلمس أي محادثة.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.2</span><span class="meta-dot">·</span><span>110 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/wa-cleaner.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="باقتي متابعة استهلاك باقة الإنترنت وحساب الفواتير والتقسيمة، عربي وأوفلاين. أدوات">
+      <a class="card-main" href="app-baqti.html" aria-label="تفاصيل تطبيق باقتي">
+        <span class="app-icon"><img src="icons/baqti.png" alt="أيقونة باقتي" loading="lazy"></span>
+        <span class="app-name">باقتي</span>
+        <span class="app-desc">متابعة استهلاك باقة الإنترنت وحساب الفواتير والتقسيمة، عربي وأوفلاين.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.0</span><span class="meta-dot">·</span><span>181 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/baqti.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="تقويمي تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول. أدوات">
+      <a class="card-main" href="app-taqweemi.html" aria-label="تفاصيل تطبيق تقويمي">
+        <span class="app-icon"><img src="icons/taqweemi.png" alt="أيقونة تقويمي" loading="lazy"></span>
+        <span class="app-name">تقويمي</span>
+        <span class="app-desc">تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 1.1</span><span class="meta-dot">·</span><span>411 كيلو</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/taqweemi.apk" download>تحميل</a></div>
+    </article>
+<article class="app-card" data-category="tools" data-search="شاشة الآيفون واجهة تليفون وشاشة اتصال وجهات اتصال بشكل الآيفون، عربي بالكامل. أدوات">
+      <a class="card-main" href="app-dialer.html" aria-label="تفاصيل تطبيق شاشة الآيفون">
+        <span class="app-icon"><img src="icons/dialer.png" alt="أيقونة شاشة الآيفون" loading="lazy"></span>
+        <span class="app-name">شاشة الآيفون</span>
+        <span class="app-desc">واجهة تليفون وشاشة اتصال وجهات اتصال بشكل الآيفون، عربي بالكامل.</span>
+      </a>
+      <div class="app-meta"><span>إصدار 2.0</span><span class="meta-dot">·</span><span>4.1 ميجا</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="apk/dialer.apk" download>تحميل</a></div>
+    </article>
     </div>
+    <p class="empty-state" id="empty-state" hidden>مفيش تطبيقات مطابقة. جرّب كلمة تانية.</p>
   </section>
-
-  <span id="apps"></span>
-  <section class="sec" id="tools">
-    <div class="sec-head">
-      <h2>أدوات</h2>
-      <span data-count="tools">١٢ تطبيق</span>
-    </div>
-    <div class="grid">
-      <a class="card" href="app-motasfa7.html">
-        <span class="icon"><img src="icons/motasfa7.svg" alt="متصفح"></span>
-        <span class="name">متصفح</span>
-        <span class="meta">محرك فايرفوكس ومزامنة · إصدار 1.2 · 88 ميجا · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-zaka.html">
-        <span class="icon"><img src="icons/zaka.png" alt="ذكاء"></span>
-        <span class="name">ذكاء</span>
-        <span class="meta">مساعد ذكاء اصطناعي بالعربي · إصدار 5.5 · 86 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-neoplayer.html">
-        <span class="icon"><img src="icons/neoplayer.png" alt="NeoPlayer"></span>
-        <span class="name">NeoPlayer</span>
-        <span class="meta">مشغل فيديو عربي خفيف · إصدار 1.14 · 15.7 ميجا · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-shir-2.html">
-        <span class="icon"><img src="icons/shir.png" alt="شير 4.4"></span>
-        <span class="name">شير 4.4</span>
-        <span class="meta">نقل ملفات على نفس الشبكة · 377 كيلو · أندرويد 5+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-khazna.html">
-        <span class="icon"><img src="icons/khazna.png" alt="الخزنة"></span>
-        <span class="name">الخزنة</span>
-        <span class="meta">خزنة مشفرة للملفات · إصدار 1.3 · 54 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-scanpdf.html">
-        <span class="icon"><img src="icons/scanpdf.png" alt="ScanPDF Pro"></span>
-        <span class="name">ScanPDF Pro</span>
-        <span class="meta">ماسح مستندات وملفات PDF · إصدار 1.0g · 665 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-status-saver.html">
-        <span class="icon"><img src="icons/status-saver.png" alt="حافظ حالات الواتساب"></span>
-        <span class="name">حافظ حالات الواتساب</span>
-        <span class="meta">تحميل حالات واتساب للاستوديو · 427 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-applock.html">
-        <span class="icon"><img src="icons/applock.png" alt="قفل التطبيقات"></span>
-        <span class="name">قفل التطبيقات</span>
-        <span class="meta">قفل بالرمز والبصمة وسيلفي المتطفل · إصدار 1.0g · 332 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-wa-cleaner.html">
-        <span class="icon"><img src="icons/wa-cleaner.png" alt="منظف الواتساب"></span>
-        <span class="name">منظف الواتساب</span>
-        <span class="meta">مسح الملفات المكررة وتوفير مساحة · 110 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-baqti.html">
-        <span class="icon"><img src="icons/baqti.png" alt="باقتي"></span>
-        <span class="name">باقتي</span>
-        <span class="meta">حاسبة الإنترنت والفواتير · 181 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-taqweemi.html">
-        <span class="icon"><img src="icons/taqweemi.png" alt="تقويمي"></span>
-        <span class="name">تقويمي</span>
-        <span class="meta">تقويم شهري وهجري · 411 كيلو · أندرويد 8+</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-      <a class="card" href="app-dialer.html">
-        <span class="icon"><img src="icons/dialer.png" alt="تغيير شاشة الاتصال لشاشة آيفون"></span>
-        <span class="name">تغيير شاشة الاتصال لشاشة آيفون</span>
-        <span class="meta">شاشة اتصال بشكل الآيفون · 4.1 ميجا</span>
-        <span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> التفاصيل</span>
-      </a>
-    </div>
-  </section>
-
-  <div class="note">
-    <b>ملاحظة:</b> التطبيقات مش على جوجل بلاي، فالتليفون هينبهك إنها من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.
-  </div>
-
-  <footer>
-    <p class="dev">مطور الموقع:
-      <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a>
-      <noscript><span class="email-off">فعّل الجافاسكريبت في المتصفح عشان يظهر الإيميل.</span></noscript>
-    </p>
-    <a href="index.html#tools">أدوات</a> · <a href="index.html#islamic">إسلاميات</a> · <a href="index.html#games">ألعاب</a> · <a href="privacy.html">الخصوصية</a><br>
-    ziads-tools · تطبيقات وألعاب من صنع زياد
+  <aside class="install-note">التطبيقات مش على جوجل بلاي، فالتليفون هينبهك إنها من مصدر غير معروف. لو رفض التثبيت: افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</aside>
+  <footer class="site-footer" id="developer">
+    <div><strong>ziads-tools</strong><span>تطبيقات وألعاب أندرويد من صنع زياد</span></div>
+    <a data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a>
+    <a href="privacy.html">الخصوصية</a>
   </footer>
-</div>
+</main>
 <script>
-  (function () {
-    function count(id, one, two, many, none) {
-      var sec = document.getElementById(id);
-      if (!sec) return;
-      var span = sec.querySelector('.sec-head span');
-      if (!span) return;
-      var n = sec.querySelectorAll('.grid .card').length;
-      span.textContent = n === 0 ? none : n === 1 ? one : n === 2 ? two : n + ' ' + many;
-    }
-    count('games', 'لعبة واحدة', 'لعبتين', 'ألعاب', 'مفيش ألعاب');
-    count('islamic', 'تطبيق واحد', 'تطبيقين', 'تطبيقات', 'مفيش تطبيقات');
-    count('tools', 'تطبيق واحد', 'تطبيقين', 'تطبيقات', 'مفيش تطبيقات');
-  })();
+(function () {
+  const chips = [...document.querySelectorAll('.filter-chip')];
+  const cards = [...document.querySelectorAll('.app-card')];
+  const search = document.getElementById('store-search');
+  const count = document.getElementById('result-count');
+  const empty = document.getElementById('empty-state');
+  const title = document.getElementById('catalog-title');
+  const labels = {all:'كل التطبيقات',games:'ألعاب',islamic:'إسلاميات',tools:'أدوات',ai:'ذكاء اصطناعي'};
+  let active = 'all';
+  function render() {
+    const term = (search.value || '').trim().toLocaleLowerCase('ar');
+    let visible = 0;
+    cards.forEach(card => {
+      const matches = (active === 'all' || card.dataset.category === active) && (!term || card.dataset.search.toLocaleLowerCase('ar').includes(term));
+      card.hidden = !matches;
+      if (matches) visible++;
+    });
+    title.textContent = term ? 'نتايج البحث' : labels[active];
+    count.textContent = visible === 1 ? 'تطبيق واحد' : visible === 2 ? 'تطبيقين' : `${visible} تطبيق`;
+    empty.hidden = visible !== 0;
+  }
+  chips.forEach(chip => chip.addEventListener('click', () => {
+    active = chip.dataset.filter;
+    chips.forEach(item => { const selected = item === chip; item.classList.toggle('is-selected', selected); item.setAttribute('aria-pressed', selected ? 'true' : 'false'); });
+    render();
+  }));
+  document.querySelectorAll('[data-nav-filter]').forEach(link => link.addEventListener('click', () => {
+    const chip = chips.find(item => item.dataset.filter === link.dataset.navFilter);
+    if (chip) chip.click();
+  }));
+  search.addEventListener('input', render);
+  render();
+})();
 </script>
 <script src="site.js"></script>
 <script data-goatcounter="https://ziads-tools.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
