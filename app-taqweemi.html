@@ -1,112 +1,121 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+
+<html dir="rtl" lang="ar">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#01875f">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#111318" name="theme-color"/>
 <title>تقويمي · متجر زياد</title>
-<meta name="description" content="تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول.">
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"></noscript>
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="app.css">
-</head>
+<meta content="تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول." name="description"/>
+<link href="manifest.json" rel="manifest"/>
+<link href="icon-192.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;display=swap" rel="preload"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/>
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/></noscript>
+
+
+<link href="store-preview.css" rel="stylesheet"/><link href="app-detail.css" rel="stylesheet"/></head>
 <body>
-<div class="wrap detail">
-  <header class="hdr hdr-app">
-    <div class="hdr-top">
-      <a class="pill" href="index.html">رجوع</a>
-      <span class="hdr-title">تقويمي</span>
-      <button class="menubtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mainmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    </div>
-    <nav class="menu" id="mainmenu" hidden>
-      <button type="button" data-install>إضافة المتجر على الشاشة الرئيسية</button>
-      <a href="index.html">كل التطبيقات</a>
-      <a href="index.html#games">ألعاب</a>
-      <a href="index.html#islamic">إسلاميات</a>
-      <a href="index.html#tools">أدوات</a>
-      <p class="menu-hint" hidden></p>
-    </nav>
-  </header>
-
-  <section class="hero">
-    <span class="appicon"><img src="icons/taqweemi.png" alt="تقويمي"></span>
-    <div class="hero-txt">
-      <h1>تقويمي</h1>
-      <p class="tag">تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول.</p>
-      <div class="chips">
-        <span class="chip2">أدوات</span>
-        <span class="chip2">إصدار 1.1</span>
-        <span class="chip2">411 كيلو</span>
-        <span class="chip2">أندرويد 8.0+</span>
-      </div>
-    </div>
-  </section>
-
-  <div class="cta">
-    <a class="btn-dl big" href="apk/taqweemi.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل الـAPK · 411 كيلو</a>
-    <p class="cta-note">نسخة 1.1 · آخر تحديث ٢٤ ديسمبر ٢٠٢٦</p>
-  </div>
-
-  <section class="shots-sec">
-    <h2 class="shots-title">صور من التطبيق</h2>
-    <div class="gallery">
-        <a class="shot" href="shots/taqweemi-1.jpg" target="_blank" rel="noopener"><img src="shots/taqweemi-1.jpg" alt="صورة من تقويمي" loading="lazy"></a>
-        <a class="shot" href="shots/taqweemi-2.jpg" target="_blank" rel="noopener"><img src="shots/taqweemi-2.jpg" alt="صورة من تقويمي" loading="lazy"></a>
-        <a class="shot" href="shots/taqweemi-3.jpg" target="_blank" rel="noopener"><img src="shots/taqweemi-3.jpg" alt="صورة من تقويمي" loading="lazy"></a>
-        <a class="shot" href="shots/taqweemi-4.jpg" target="_blank" rel="noopener"><img src="shots/taqweemi-4.jpg" alt="صورة من تقويمي" loading="lazy"></a>
-    </div>
-  </section>
-
-
-  <section class="pcard">
-    <h2>عن التطبيق</h2>
-        <p>تقويم كامل على تليفونك: عرض شهري وأسبوعي ويومي، وتضيف فيه أحداث بالعنوان والتاريخ والوقت والملاحظات.</p>
-        <p>تحط تنبيه قبل الحدث من ٥ دقايق لحد يوم، والتنبيه بيشتغل والتطبيق مقفول.</p>
-        <p>التقويم الهجري (أم القرى) جنب الميلادي في نفس الشاشة، وفيه صفحة مناسبات وإجازات مصرية.</p>
-        <p>فيه بحث وتصنيف بالألوان ووضع ليلي، والتطبيق مش بيطلب إذن إنترنت خالص.</p>
-  </section>
-
-  <section class="pcard">
-    <h2>المميزات</h2>
-    <ul class="feat">
-        <li>عرض شهري وأسبوعي ويومي</li>
-        <li>إضافة وتعديل وحذف الأحداث</li>
-        <li>تنبيهات بتشتغل والتطبيق مقفول</li>
-        <li>تكرار يومي وأسبوعي وشهري وسنوي</li>
-        <li>تقويم هجري أم القرى</li>
-        <li>مناسبات وإجازات مصرية</li>
-        <li>بحث وتصنيف بالألوان ووضع ليلي</li>
-        <li>بدون إذن إنترنت</li>
-    </ul>
-  </section>
-
-  <section class="pcard">
-    <h2>بيانات التطبيق</h2>
-    <dl class="facts">
-      <div><dt>الإصدار</dt><dd>1.1</dd></div>
-      <div><dt>الحجم</dt><dd>411 كيلو</dd></div>
-      <div><dt>أقل إصدار أندرويد</dt><dd>8.0 وأحدث</dd></div>
-      <div><dt>اسم الحزمة</dt><dd class="ltr">com.taqweemi.calendar</dd></div>
-    </dl>
-  </section>
-
-  <div class="dl">
-    <p class="warn">التطبيق مش منشور على جوجل بلاي، فالتليفون هينبهك إنه من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</p>
-  </div>
-  <div class="stickybar"><a class="btn-dl big" href="apk/taqweemi.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 3.5-3.5M12 14 8.5 10.5"/><path d="M5 17v2h14v-2"/></svg> تحميل · 411 كيلو</a></div>
-  <footer>
-    <p class="dev">المتجر من تطوير <a class="email" data-email data-u1="helal" data-u2="mamou4" data-d="gmail" data-t="com"></a></p>
-    <a href="index.html">كل التطبيقات</a> · <a href="privacy.html">الخصوصية</a><br>
+<header class="site-header" id="top">
+<div class="header-inner">
+<a aria-label="ziads-tools الرئيسية" class="brand" href="index.html#top">
+<img alt="" src="icon-192.png"/>
+<span class="brand-copy"><small class="brand-owner" dir="ltr">Ziad Soliman Mahmoud</small><strong>تطبيقاتي <b>·</b> ziads-tools</strong><small>معرض وتطبيقات أندرويد من صنع زياد</small></span>
+</a>
+<nav aria-label="التنقل الرئيسي" class="main-nav">
+<a class="nav-link" href="index.html#top">الرئيسية</a>
+<a class="nav-link is-active" href="index.html#apps">تطبيقاتي</a>
+<a class="nav-link" href="index.html?category=tools#apps">الأدوات</a>
+<a class="nav-link" href="index.html#developer">حول المطور</a>
+</nav>
+<form action="index.html" class="header-tools" method="get" role="search">
+<label class="search-box"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 4.2 4.2"></path></svg><input aria-label="ابحث عن تطبيق" autocomplete="off" id="store-search" name="q" placeholder="ابحث عن تطبيق أو لعبة..." type="search"/></label>
+<button class="install-btn" data-install="" type="button">ثبّت التطبيق</button>
+</form>
+</div>
+</header>
+<main class="page-shell">
+<section aria-labelledby="hero-title" class="hero detail-page-hero">
+<p class="eyebrow"><span class="eyebrow-name" dir="ltr">Ziad Soliman Mahmoud</span> <span class="eyebrow-dot">·</span> تطبيقات أندرويد موثوقة</p>
+<h1 id="hero-title">تقويمي <span>·</span> تطبيقاتي</h1>
+<p class="hero-copy">تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول.</p>
+<div aria-label="فئات التطبيقات" class="filters" role="group">
+<a class="filter-chip" href="index.html#apps">الكل</a>
+<a class="filter-chip" href="index.html?category=games#apps">ألعاب</a>
+<a class="filter-chip" href="index.html?category=islamic#apps">إسلاميات</a>
+<a class="filter-chip is-selected" href="index.html?category=tools#apps">أدوات</a>
+<a class="filter-chip" href="index.html?category=ai#apps">ذكاء اصطناعي</a>
+</div>
+</section>
+<section aria-label="تفاصيل تقويمي" class="detail-layout">
+<article class="detail-summary">
+<div class="detail-app-identity">
+<span class="detail-icon"><img alt="تقويمي" src="icons/taqweemi.png"/></span>
+<div class="detail-title-copy">
+<span class="detail-category">أدوات</span>
+<h2>تقويمي</h2>
+<p>تقويم شهري وأسبوعي بهجري أم القرى، وتنبيهات بتشتغل والتطبيق مقفول.</p>
+</div>
+</div>
+<div aria-label="بيانات سريعة" class="detail-meta">
+<span class="detail-pill">إصدار 1.1</span><span class="detail-pill">411 كيلو</span><span class="detail-pill">أندرويد 8.0+</span>
+</div>
+<div class="detail-action-row">
+<a class="download-btn detail-download" download="" href="apk/taqweemi.apk">تحميل</a>
+<span class="detail-updated">نسخة 1.1 · آخر تحديث ٢٤ ديسمبر ٢٠٢٦</span>
+</div>
+</article>
+<section class="shots-sec">
+<h2 class="shots-title">صور من التطبيق</h2>
+<div class="gallery">
+<a class="shot" href="shots/taqweemi-1.jpg" rel="noopener" target="_blank"><img alt="صورة من تقويمي" loading="lazy" src="shots/taqweemi-1.jpg"/></a>
+<a class="shot" href="shots/taqweemi-2.jpg" rel="noopener" target="_blank"><img alt="صورة من تقويمي" loading="lazy" src="shots/taqweemi-2.jpg"/></a>
+<a class="shot" href="shots/taqweemi-3.jpg" rel="noopener" target="_blank"><img alt="صورة من تقويمي" loading="lazy" src="shots/taqweemi-3.jpg"/></a>
+<a class="shot" href="shots/taqweemi-4.jpg" rel="noopener" target="_blank"><img alt="صورة من تقويمي" loading="lazy" src="shots/taqweemi-4.jpg"/></a>
+</div>
+</section>
+<section class="pcard detail-about">
+<h2>عن التطبيق</h2>
+<p>تقويم كامل على تليفونك: عرض شهري وأسبوعي ويومي، وتضيف فيه أحداث بالعنوان والتاريخ والوقت والملاحظات.</p>
+<p>تحط تنبيه قبل الحدث من ٥ دقايق لحد يوم، والتنبيه بيشتغل والتطبيق مقفول.</p>
+<p>التقويم الهجري (أم القرى) جنب الميلادي في نفس الشاشة، وفيه صفحة مناسبات وإجازات مصرية.</p>
+<p>فيه بحث وتصنيف بالألوان ووضع ليلي، والتطبيق مش بيطلب إذن إنترنت خالص.</p>
+</section>
+<section class="pcard detail-features-card">
+<h2>المميزات</h2>
+<ul class="feat">
+<li>عرض شهري وأسبوعي ويومي</li>
+<li>إضافة وتعديل وحذف الأحداث</li>
+<li>تنبيهات بتشتغل والتطبيق مقفول</li>
+<li>تكرار يومي وأسبوعي وشهري وسنوي</li>
+<li>تقويم هجري أم القرى</li>
+<li>مناسبات وإجازات مصرية</li>
+<li>بحث وتصنيف بالألوان ووضع ليلي</li>
+<li>بدون إذن إنترنت</li>
+</ul>
+</section>
+<section class="pcard detail-facts-card">
+<h2>بيانات التطبيق</h2>
+<dl class="facts">
+<div><dt>الإصدار</dt><dd>1.1</dd></div>
+<div><dt>الحجم</dt><dd>411 كيلو</dd></div>
+<div><dt>أقل إصدار أندرويد</dt><dd>8.0 وأحدث</dd></div>
+<div><dt>اسم الحزمة</dt><dd class="ltr">com.taqweemi.calendar</dd></div>
+</dl>
+</section>
+<div class="dl detail-notice">
+<p class="warn">التطبيق مش منشور على جوجل بلاي، فالتليفون هينبهك إنه من مصدر غير معروف. لو رفض التثبيت: الإعدادات ← التطبيقات ← الوصول الخاص ← افتح «تثبيت تطبيقات غير معروفة» للمتصفح اللي بتحمل منه.</p>
+</div>
+</section>
+<footer class="site-footer detail-footer">
+<p class="dev">المتجر من تطوير <a class="email" data-d="gmail" data-email="" data-t="com" data-u1="helal" data-u2="mamou4"></a></p>
+<a href="index.html">كل التطبيقات</a> · <a href="privacy.html">الخصوصية</a><br/>
     متجر زياد · تطبيقات وألعاب أندرويد من صنع زياد
   </footer>
-</div>
+</main>
 <script src="site.js"></script>
-<script data-goatcounter="https://ziads-tools.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script async="" data-goatcounter="https://ziads-tools.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

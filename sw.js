@@ -1,8 +1,8 @@
 /* service worker: كاش بسيط للصفحات والأيقونات، ومفيش تخزين لملفات الـAPK */
-const CACHE = 'ziads-tools-v13';
+const CACHE = 'ziads-tools-v14';
 const CORE = [
-  'index.html', 'privacy.html',
-  'site.css', 'site-old.css', 'app.css', 'site.js', 'manifest.json',
+  'index.html', 'privacy.html', 'app-motasfa7.html',
+  'site.css', 'site-old.css', 'app.css', 'site.js', 'manifest.json', 'store-preview.css', 'app-detail.css',
   'app-salat.html', 'app-shir-2.html', 'app-kameen.html', 'app-dialer.html',
   'app-speed.html', 'app-taqweemi.html', 'app-mushaf.html',
   'app-zaka.html', 'app-neoplayer.html', 'app-khazna.html', 'app-baqti.html',
@@ -11,7 +11,7 @@ const CORE = [
   'icons/taqweemi.png', 'icons/mushaf.png', 'icons/dialer.png',
   'icons/zaka.png', 'icons/neoplayer.png', 'icons/khazna.png', 'icons/baqti.png',
   'icons/scanpdf.png', 'icons/status-saver.png', 'icons/applock.png', 'icons/wa-cleaner.png',
-  'icon-192.png', 'icon-512.png'
+  'icon-192.png', 'icon-512.png', 'icon_192-0f5b328b.png'
 ];
 
 self.addEventListener('install', (e) => {

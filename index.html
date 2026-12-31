@@ -90,8 +90,8 @@
         <span class="app-name">متصفح</span>
         <span class="app-desc">متصفح بواجهة عربية وإنجليزية، يحجب الإعلانات والتتبع، ويدعم التبويبات ووضع القراءة والمزامنة.</span>
       </a>
-      <div class="app-meta"><span>إصدار 1.5</span><span class="meta-dot">·</span><span>84.8 ميجا</span></div>
-      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="https://motasfa7.web.app/dl/motasfa7-1-5" download>تحميل</a></div>
+      <div class="app-meta"><span>إصدار 1.6</span><span class="meta-dot">·</span><span>84.7 ميجا</span></div>
+      <div class="card-bottom"><span class="new-label"><i aria-hidden="true"></i>جديد</span><a class="download-btn" href="https://motasfa7.web.app/dl/motasfa7-1-6" download>تحميل</a></div>
     </article>
 <article class="app-card" data-category="ai" data-search="ذكاء مساعد ذكاء اصطناعي بالعربي المصري، بيرد رد كامل ويفكر قبل ما يجاوب، ومحادثاته مشفرة على تليفونك. ذكاء اصطناعي">
       <a class="card-main" href="app-zaka.html" aria-label="تفاصيل تطبيق ذكاء">
@@ -212,6 +212,19 @@
   const title = document.getElementById('catalog-title');
   const labels = {all:'كل التطبيقات',games:'ألعاب',islamic:'إسلاميات',tools:'أدوات',ai:'ذكاء اصطناعي'};
   let active = 'all';
+
+  const params = new URLSearchParams(window.location.search);
+  const initialCategory = params.get('category');
+  const initialQuery = params.get('q');
+  if (initialCategory && labels[initialCategory]) {
+    active = initialCategory;
+    chips.forEach(item => {
+      const selected = item.dataset.filter === initialCategory;
+      item.classList.toggle('is-selected', selected);
+      item.setAttribute('aria-pressed', selected ? 'true' : 'false');
+    });
+  }
+  if (initialQuery) search.value = initialQuery;
   function render() {
     const term = (search.value || '').trim().toLocaleLowerCase('ar');
     let visible = 0;
