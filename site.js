@@ -24,7 +24,7 @@
   function apply() {
     if (!grid) return;
     var term = (q && q.value ? q.value : '').trim().toLowerCase();
-    var cards = grid.querySelectorAll('.acard');
+    var cards = grid.querySelectorAll('.app-card');
     var shown = 0;
     for (var i = 0; i < cards.length; i++) {
       var c = cards[i];
