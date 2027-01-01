@@ -28,8 +28,8 @@
     var shown = 0;
     for (var i = 0; i < cards.length; i++) {
       var c = cards[i];
-      var okCat = activeCat === 'all' || c.getAttribute('data-cat') === activeCat;
-      var okTxt = !term || (c.getAttribute('data-name') || '').toLowerCase().indexOf(term) !== -1;
+      var okCat = activeCat === 'all' || (c.getAttribute('data-cat') || c.getAttribute('data-category')) === activeCat;
+      var okTxt = !term || (c.getAttribute('data-name') || c.getAttribute('data-search') || '').toLowerCase().indexOf(term) !== -1;
       var show = okCat && okTxt;
       c.style.display = show ? '' : 'none';
       if (show) shown++;
@@ -101,4 +101,7 @@
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
   }
+  var localeLoader = document.createElement('script');
+  localeLoader.src = new URL('language-switch.js', document.currentScript.src).href;
+  document.head.appendChild(localeLoader);
 })();
