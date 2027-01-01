@@ -1,6 +1,10 @@
 (function () {
   'use strict';
 
+  var localeLoader = document.createElement('script');
+  localeLoader.src = new URL('language-switch.js', document.baseURI).href;
+  document.head.appendChild(localeLoader);
+
   /* ===== القائمة ===== */
   var btn = document.querySelector('.menubtn');
   var menu = document.getElementById('mainmenu');
@@ -101,7 +105,4 @@
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
   }
-  var localeLoader = document.createElement('script');
-  localeLoader.src = new URL('language-switch.js', document.currentScript.src).href;
-  document.head.appendChild(localeLoader);
 })();
