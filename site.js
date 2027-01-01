@@ -1,9 +1,6 @@
 (function () {
   'use strict';
 
-  var localeLoader = document.createElement('script');
-  localeLoader.src = new URL('language-switch.js', document.baseURI).href;
-  document.head.appendChild(localeLoader);
 
   /* ===== القائمة ===== */
   var btn = document.querySelector('.menubtn');
@@ -102,7 +99,4 @@
     if (user && domain) { var addr = user + '@' + domain; em.textContent = addr; em.setAttribute('href','mailto:' + addr); }
   }
 
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
-  }
 })();
