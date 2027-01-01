@@ -1,5 +1,5 @@
 /* service worker: كاش بسيط للصفحات والأيقونات، ومفيش تخزين لملفات الـAPK */
-const CACHE = 'ziads-tools-v17';
+const CACHE = 'ziads-tools-v18';
 const CORE = [
   'index.html', 'privacy.html', 'app-motasfa7.html',
   'site.css', 'site-old.css', 'app.css', 'site.js', 'language-switch.js', 'languages/en.json', 'manifest.json', 'store-preview.css', 'app-detail.css', 'ads.css',
