@@ -266,7 +266,27 @@
   render();
 })();
 </script>
-<script src="site.js"></script>
+<script>
+(function () {
+  function loadSite() {
+    var script = document.createElement('script');
+    script.src = 'site.js';
+    document.body.appendChild(script);
+  }
+  function retireOldWorker() {
+    if (!('serviceWorker' in navigator)) return Promise.resolve();
+    return navigator.serviceWorker.getRegistration().then(function (registration) {
+      return registration ? registration.unregister() : undefined;
+    }).then(function () {
+      if (!('caches' in window)) return;
+      return caches.keys().then(function (keys) {
+        return Promise.all(keys.filter(function (key) { return key.indexOf('ziads-tools-') === 0; }).map(function (key) { return caches.delete(key); }));
+      });
+    }).catch(function () {});
+  }
+  retireOldWorker().then(loadSite);
+})();
+</script>
 <script data-goatcounter="https://ziads-tools.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script id="ziads-inline-i18n">
 (function(){
