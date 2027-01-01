@@ -5,6 +5,7 @@
   if (!nav) return;
 
   var pageName = location.pathname.split('/').filter(Boolean).pop() || 'index.html';
+  if (!/\.html$/i.test(pageName)) pageName = 'index.html';
   var supportedPages = {
     'index.html': true,
     'app-applock.html': true,
